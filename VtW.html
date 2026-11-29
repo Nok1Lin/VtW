@@ -696,6 +696,27 @@ body[data-theme="fjord"] .atlas-wish-pin .mc-label{color:#F2F6FA;text-shadow:-1.
 .atlas-wish-pin.dir-b .mc-label{left:0;right:auto;top:7px;bottom:auto;transform:translateX(-50%)}
 .atlas-wish-pin.label-hidden .mc-label{display:none!important}
 .atlas-kpi-badge.wish{background:color-mix(in srgb,#7A5AF8 15%,var(--panel));color:#6941C6;border:1px solid color-mix(in srgb,#7A5AF8 35%,var(--line))}
+.atlas-kpi-badge.todo{background:color-mix(in srgb,#EA580C 14%,var(--panel));color:#C2410C;border:1px solid color-mix(in srgb,#EA580C 35%,var(--line))}
+.atlas-todo-pin{pointer-events:auto;background:transparent!important;border:0!important}
+.atlas-todo-pin .todo-gem{position:absolute;left:0;top:0;display:grid;place-items:center;width:15px;height:15px;border-radius:4.5px;background:#EA580C;color:#FFFFFF;font-size:9.5px;font-weight:900;line-height:1;border:1.5px solid #FFFFFF;transform:translate(-50%,-50%);box-shadow:0 0 0 1.5px rgba(234,88,12,.32),0 2px 6px rgba(15,23,42,.36);transition:transform .16s,box-shadow .16s,opacity .16s}
+.atlas-todo-pin.is-done .todo-gem{background:#10B981;box-shadow:0 0 0 1.5px rgba(16,185,129,.28),0 1.5px 4px rgba(15,23,42,.25);opacity:.82}
+.atlas-todo-pin:hover .todo-gem{transform:translate(-50%,-50%) scale(1.24);z-index:6;opacity:1}
+.atlas-todo-pin.is-selected .todo-gem{transform:translate(-50%,-50%) scale(1.3);box-shadow:0 0 0 3px #F59E0B,0 3px 10px rgba(0,0,0,.44);opacity:1}
+.atlas-todo-pin.is-done.is-selected .todo-gem{box-shadow:0 0 0 3px #10B981,0 3px 10px rgba(0,0,0,.44)}
+.atlas-todo-pin .mc-label{position:absolute;left:10px;top:0;transform:translate3d(0,-50%,0);white-space:nowrap;color:#C2410C;font-size:11px;font-weight:800;line-height:1.22;text-shadow:-1.5px -1.5px 0 #FFFFFF,1.5px -1.5px 0 #FFFFFF,-1.5px 1.5px 0 #FFFFFF,1.5px 1.5px 0 #FFFFFF,0 -1.8px 0 #FFFFFF,0 1.8px 0 #FFFFFF,-1.8px 0 0 #FFFFFF,1.8px 0 0 #FFFFFF,0 2px 5px rgba(15,23,42,.22);pointer-events:auto;user-select:none;-webkit-font-smoothing:antialiased}
+.atlas-todo-pin.is-done .mc-label{color:#047857;text-decoration:line-through;opacity:.85}
+body[data-theme="fjord"] .atlas-todo-pin .mc-label{color:#FDBA74;text-shadow:-1.5px -1.5px 0 #18222D,1.5px -1.5px 0 #18222D,-1.5px 1.5px 0 #18222D,1.5px 1.5px 0 #18222D,0 -1.8px 0 #18222D,0 1.8px 0 #18222D,-1.8px 0 0 #18222D,1.8px 0 0 #18222D}
+body[data-theme="fjord"] .atlas-todo-pin.is-done .mc-label{color:#6EE7B7}
+.atlas-todo-pin.dir-r .mc-label{left:10px;right:auto;top:0;bottom:auto;transform:translateY(-50%)}
+.atlas-todo-pin.dir-l .mc-label{right:10px;left:auto;top:0;bottom:auto;transform:translateY(-50%)}
+.atlas-todo-pin.dir-t .mc-label{left:0;right:auto;bottom:10px;top:auto;transform:translateX(-50%)}
+.atlas-todo-pin.dir-b .mc-label{left:0;right:auto;top:10px;bottom:auto;transform:translateX(-50%)}
+.atlas-todo-pin.label-hidden .mc-label{display:none!important}
+.map-todo-chip{display:inline-flex;align-items:center;gap:4px;padding:1.5px 6.5px;border-radius:99px;border:1px solid color-mix(in srgb,#EA580C 42%,var(--line));background:color-mix(in srgb,#EA580C 11%,var(--panel));color:var(--txt);font-size:10.5px;font-weight:750;cursor:pointer;transition:.14s;line-height:1.25}
+.map-todo-chip:hover{border-color:#EA580C;background:color-mix(in srgb,#EA580C 18%,var(--panel))}
+.map-todo-chip.active{background:#EA580C;color:#FFF;border-color:#EA580C}
+.map-todo-chip i{width:7.5px;height:7.5px;border-radius:2px;background:#EA580C;border:1px solid #FFF;display:inline-block;flex-shrink:0}
+.map-todo-chip.active i{background:#FFF}
 
 /* Anitabi-inspired Point Popup Card (16:9 Anime Frame w/ EP & Timecode + Real Photo Switch + GMap & 360 StreetView) */
 .atlas-wish-spotlight{position:absolute;right:12px;bottom:38px;z-index:540;width:min(375px,calc(100% - 24px));max-height:calc(100% - 56px);overflow-y:auto;border-radius:14px;background:color-mix(in srgb,var(--panel) 97%,#FFFFFF);border:1.5px solid color-mix(in srgb,#7A5AF8 45%,var(--line));box-shadow:0 14px 38px rgba(15,23,42,.28);backdrop-filter:blur(12px);color:var(--txt);display:flex;flex-direction:column}
@@ -893,6 +914,7 @@ body[data-theme="fjord"] .atlas-map-shell:not(.is-night-bm):not(.is-street-zoom)
       <label class="atlas-toggle-chip"><input type="checkbox" id="atlasTogglePins" checked> 节点</label>
       <label class="atlas-toggle-chip"><input type="checkbox" id="atlasToggleRoutes" checked> 路线</label>
       <label class="atlas-toggle-chip"><input type="checkbox" id="atlasToggleWish" checked> ✦ 想去地点</label>
+      <label class="atlas-toggle-chip"><input type="checkbox" id="atlasToggleTodo" checked> ☑️ TODO</label>
     </div>
     <div class="atlas-layer-group">
       <button type="button" class="atlas-cam-btn" data-atlas-cam="all">全览</button>
@@ -1588,6 +1610,7 @@ body[data-theme="fjord"] .atlas-map-shell:not(.is-night-bm):not(.is-street-zoom)
       <p>旅行与户外待办清单。</p>
     </div>
     <div class="right">
+      <button type="button" class="btn tiny" data-todo-show-all-map>🗺️ 在地图上查看</button>
       <span class="tag" id="wishlistCounter"></span>
     </div>
   </div>
@@ -1602,8 +1625,20 @@ body[data-theme="fjord"] .atlas-map-shell:not(.is-night-bm):not(.is-street-zoom)
     <div class="wishlist-grid" id="wishlistBox"></div>
     <div class="rowline"></div>
     <div class="right" style="flex-wrap:wrap;gap:8px">
+      <select class="inline-in" id="newWishCat" aria-label="TODO 分类" style="width:auto;min-width:106px">
+        <option value="户外极限">户外极限</option>
+        <option value="潜水">潜水</option>
+        <option value="攀冰">攀冰</option>
+        <option value="雪山攀登">雪山攀登</option>
+        <option value="徒步">徒步</option>
+        <option value="冬季赏雪">冬季赏雪</option>
+        <option value="冬季远行">冬季远行</option>
+        <option value="骑乘观赛">骑乘观赛</option>
+        <option value="手艺学徒">手艺学徒</option>
+        <option value="旅行体验">旅行体验</option>
+      </select>
       <input class="inline-in" style="flex:1;min-width:180px" id="newWishTitle" placeholder="新增想做的事…">
-      <input class="inline-in" style="flex:1;min-width:180px" id="newWishQuote" placeholder="地点（选填）">
+      <input class="inline-in" style="flex:1;min-width:180px" id="newWishQuote" placeholder="地点（选填，填城市/国家自动上地图）">
       <button class="btn primary" id="addWishBtn" type="button">+ 添加</button>
     </div>
   </div>
@@ -2604,16 +2639,105 @@ function renderGear(){
 function renderLoad(){let total=weightTotal(),max=bag().max;$('loadMetrics').innerHTML=metric('当前估算总重',total.toFixed(2)+' kg','含水、食物和所选背包')+metric('背包自重',bag().kg.toFixed(2)+' kg',bag().name)+metric('参考余量',Math.max(0,max-total).toFixed(2)+' kg',total>max?'已超参考上限':'至保守参考上限')+metric('负重区间',total<=max?'区间内':'需减重','不保证实际背负舒适');$('weightRows').innerHTML=defaultWeights.map(([id,name])=>`<div class="list-row"><span>${name}</span><div class="right"><input class="mini-in" style="width:100px" data-weight="${id}" type="number" min="0" max="40" step="0.05" value="${state.weights[id]}"><span class="muted small">kg</span></div></div>`).join('');$('waterL').value=state.water;$('foodKg').value=state.food;let gearMass=bag().kg+Object.values(state.weights).reduce((s,x)=>s+nnum(x),0);$('weightSummary').innerHTML=`<div class="list-row"><div>当前候选</div><strong>${esc(bag().name)}</strong></div><div class="list-row"><div>规划参考负重上限</div><strong>${max.toFixed(1)}kg</strong></div><div class="list-row"><div>模拟实际总重</div><strong>${total.toFixed(2)}kg</strong></div><div class="progress"><div style="width:${Math.min(100,total/max*100)}%;background:${total>max?'#ef9a98':''}"></div></div><div class="right small muted">${(total/max*100).toFixed(0)}% · ${total>max?'超过参考上限':'落在参考上限以内'}</div><div class="rowline"></div><div class="breakdown"><span style="flex:${gearMass};background:#8bc7e8"></span><span style="flex:${nnum(state.water)};background:#bce589"></span><span style="flex:${nnum(state.food)};background:#efc18a"></span></div><div class="legend"><span><i class="dot" style="background:#8bc7e8"></i>装备 ${gearMass.toFixed(2)}kg</span><span><i class="dot" style="background:#bce589"></i>水 ${nnum(state.water)}kg</span><span><i class="dot" style="background:#efc18a"></i>食物 ${nnum(state.food)}kg</span></div><p class="muted small mt">体积不能由重量推算。确定帐篷、睡袋和睡垫型号后，还需要做实物试装。</p>`}
 let wishFilterCat='all';
 const OBSIDIAN_WISHLIST_SEED=[
-  {id:'w-1',cat:'潜水',title:'OW + AOW 潜水考证（埃及达哈卜）',quote:'“ow+aow 寒假埃及达哈卜”',source:'Diary/2026-08-07 約束.md · 2026-11-12',place:'埃及 · 达哈卜',done:false},
-  {id:'w-2',cat:'攀冰',title:'四川双桥沟攀冰培训',quote:'“3. 四川双桥沟 攀冰培训”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'四川 · 四姑娘山双桥沟',done:false},
-  {id:'w-3',cat:'雪山攀登',title:'乌库楚冰壁直上',quote:'“乌库楚冰壁直上 / 高山协作”',source:'Diary/2026-08-07 約束.md',place:'四姑娘山 · 乌库楚 (5526m)',done:false},
-  {id:'w-4',cat:'骑乘观赛',title:'赛马 & 马场体验',quote:'“旅居？打工 带食宿 +旅游，我想要去马场了”',source:'Diary/2026-11-21 想去马场与未来日记春物.md',place:'马场 / 日本竞马场',done:false},
-  {id:'w-5',cat:'徒步',title:'香港 + 麦理浩径徒步',quote:'“5. hk+麦理浩径？”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'中国香港 · 麦理浩径',done:false},
-  {id:'w-6',cat:'冬季赏雪',title:'河南老君山雪景',quote:'“4. 河南老君山”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'河南洛阳 · 老君山',done:false},
-  {id:'w-7',cat:'冬季远行',title:'UK 英国冬季旅行',quote:'“1. uk旅行……我的旅游需要一个故事，还是去uk吧？”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'英国 · UK',done:false},
-  {id:'w-8',cat:'冬季远行',title:'北海道冬季旅行',quote:'“我想要狂风暴雪 想要一览众山小……或者北海道也不错”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'日本 · 北海道',done:false},
-  {id:'w-9',cat:'手艺学徒',title:'上海居酒屋烧鸟店 学徒学习手艺',quote:'“上海居酒屋烧鸟店 学徒学习手艺”',source:'2026-11-28 TODO 更新',place:'中国 · 上海',done:false}
+  {id:'w-1',cat:'潜水',title:'OW + AOW 潜水考证（埃及达哈卜）',mapLabel:'达哈卜潜水考证',quote:'“ow+aow 寒假埃及达哈卜”',source:'Diary/2026-08-07 約束.md · 2026-11-12',place:'埃及 · 达哈卜',country:'埃及',lat:28.4949,lng:34.5135,zoom:12,done:false},
+  {id:'w-2',cat:'攀冰',title:'四川双桥沟攀冰培训',mapLabel:'双桥沟攀冰培训',quote:'“3. 四川双桥沟 攀冰培训”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'四川 · 四姑娘山双桥沟',country:'中国',lat:31.0280,lng:102.8380,zoom:11,done:false},
+  {id:'w-3',cat:'雪山攀登',title:'乌库楚冰壁直上',mapLabel:'乌库楚冰壁直上',quote:'“乌库楚冰壁直上 / 高山协作”',source:'Diary/2026-08-07 約束.md',place:'四姑娘山 · 乌库楚 (5526m)',country:'中国',lat:29.2854,lng:101.6899,zoom:11,done:false},
+  {id:'w-4',cat:'骑乘观赛',title:'赛马 & 马场体验',mapLabel:'赛马 & 马场体验',quote:'“旅居？打工 带食宿 +旅游，我想要去马场了”',source:'Diary/2026-11-21 想去马场与未来日记春物.md',place:'马场 / 日本竞马场',country:'日本',lat:35.6625,lng:139.4850,zoom:12,done:false},
+  {id:'w-5',cat:'徒步',title:'香港 + 麦理浩径徒步',mapLabel:'麦理浩径徒步',quote:'“5. hk+麦理浩径？”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'中国香港 · 麦理浩径',country:'中国',lat:22.3844,lng:114.3780,zoom:12,done:false},
+  {id:'w-6',cat:'冬季赏雪',title:'河南老君山雪景',mapLabel:'老君山雪景',quote:'“4. 河南老君山”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'河南洛阳 · 老君山',country:'中国',lat:33.7206,lng:111.6436,zoom:11,done:false},
+  {id:'w-7',cat:'冬季远行',title:'UK 英国冬季旅行',mapLabel:'UK 冬季旅行',quote:'“1. uk旅行……我的旅游需要一个故事，还是去uk吧？”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'英国 · UK',country:'英国',lat:51.5074,lng:-0.1278,zoom:6,done:false},
+  {id:'w-8',cat:'冬季远行',title:'北海道冬季旅行',mapLabel:'北海道冬季旅行',quote:'“我想要狂风暴雪 想要一览众山小……或者北海道也不错”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'日本 · 北海道',country:'日本',lat:43.0618,lng:141.3545,zoom:7,done:false},
+  {id:'w-9',cat:'手艺学徒',title:'上海居酒屋烧鸟店 学徒学习手艺',mapLabel:'烧鸟店学徒',quote:'“上海居酒屋烧鸟店 学徒学习手艺”',source:'2026-11-28 TODO 更新',place:'中国 · 上海',country:'中国',lat:31.2240,lng:121.4600,zoom:12,done:false}
 ];
+function vtwTodoHasCoords(todo){
+  if(!todo)return false;
+  const {lat,lng}=todo;
+  if(lat===null||lat===undefined||lat===''||lng===null||lng===undefined||lng==='')return false;
+  const nLat=Number(lat),nLng=Number(lng);
+  return Number.isFinite(nLat)&&Number.isFinite(nLng)&&Math.abs(nLat)<=90&&Math.abs(nLng)<=180;
+}
+function vtwMatchLocalPlaceCoords(placeText='',titleText=''){
+  const rawTokens=String(placeText||'').split(/[·/,\s，、|()（）]+/).map(s=>s.trim()).filter(s=>s.length>=2);
+  const full=String(placeText||'').trim();
+  const queries=[...new Set([...(full?[full]:[]),...rawTokens.slice().reverse()])];
+  const titleStr=String(titleText||'').trim();
+  const candidates=[];
+  for(const s of (typeof guideStops!=='undefined'?guideStops:[])){
+    if(Number.isFinite(Number(s[2]))&&Number.isFinite(Number(s[3])))candidates.push({name:s[0],country:s[1],lat:Number(s[2]),lng:Number(s[3]),zoom:11});
+  }
+  for(const trip of (state?.travelTrips||[])){
+    for(const st of (trip?.stops||[])){
+      if(vtwTodoHasCoords(st))candidates.push({name:st.name,country:st.country||'',lat:Number(st.lat),lng:Number(st.lng),zoom:11});
+    }
+  }
+  if(typeof ATLAS_WISHLIST_SEED!=='undefined'&&Array.isArray(ATLAS_WISHLIST_SEED)){
+    for(const w of ATLAS_WISHLIST_SEED){
+      if(vtwTodoHasCoords(w))candidates.push({name:w.name,country:w.country||'',lat:Number(w.lat),lng:Number(w.lng),zoom:w.zoom||11});
+    }
+  }
+  if(typeof ATLAS_COUNTRY_DETAIL==='object'&&ATLAS_COUNTRY_DETAIL?.cities){
+    for(const [a3,arr] of Object.entries(ATLAS_COUNTRY_DETAIL.cities)){
+      const feat=typeof atlasGetWorldFeatureByA3==='function'?atlasGetWorldFeatureByA3(a3):null;
+      const cZh=feat?.properties?.NAME_ZH||feat?.properties?.ADMIN||'';
+      for(const c of (arr||[])){
+        candidates.push({name:c.zh,en:c.en,country:cZh,lat:Number(c.lat),lng:Number(c.lng),zoom:11});
+      }
+    }
+  }
+  if(typeof ATLAS_WORLD_GEOJSON==='object'&&Array.isArray(ATLAS_WORLD_GEOJSON?.features)){
+    for(const f of ATLAS_WORLD_GEOJSON.features){
+      const p=f.properties||{};
+      if(p.CONTINENT==='Antarctica')continue;
+      let cLat=p.LABEL_LAT, cLng=p.LABEL_LNG;
+      if((!Number.isFinite(cLat)||!Number.isFinite(cLng))&&f.geometry?.coordinates){
+        const ring=f.geometry.type==='Polygon'?f.geometry.coordinates[0]:f.geometry.coordinates[0]?.[0];
+        if(Array.isArray(ring)&&ring.length){
+          let minX=Infinity,maxX=-Infinity,minY=Infinity,maxY=-Infinity;
+          for(const pt of ring){
+            if(pt[0]<minX)minX=pt[0];if(pt[0]>maxX)maxX=pt[0];
+            if(pt[1]<minY)minY=pt[1];if(pt[1]>maxY)maxY=pt[1];
+          }
+          if(Number.isFinite(minX)){cLng=(minX+maxX)/2;cLat=(minY+maxY)/2;}
+        }
+      }
+      if(Number.isFinite(cLat)&&Number.isFinite(cLng)){
+        candidates.push({name:p.NAME_ZH||p.ADMIN||'',en:p.ADMIN||'',country:p.NAME_ZH||p.ADMIN||'',lat:Number(cLat),lng:Number(cLng),zoom:5});
+      }
+    }
+  }
+  for(const q of queries){
+    const ql=q.toLowerCase();
+    let hit=candidates.find(c=>String(c.name||'').toLowerCase()===ql||String(c.en||'').toLowerCase()===ql);
+    if(!hit)hit=candidates.find(c=>(c.name&&c.name.toLowerCase().includes(ql))||(ql.length>=2&&c.name&&ql.includes(c.name.toLowerCase())));
+    if(hit)return {lat:hit.lat,lng:hit.lng,country:hit.country||'',zoom:hit.zoom||10};
+  }
+  if(titleStr){
+    const tl=titleStr.toLowerCase();
+    const hit=candidates.find(c=>c.name&&c.name.length>=2&&tl.includes(c.name.toLowerCase()));
+    if(hit)return {lat:hit.lat,lng:hit.lng,country:hit.country||'',zoom:hit.zoom||10};
+  }
+  return null;
+}
+async function vtwGeocodeTodoAsync(todoId,query){
+  const q=String(query||'').trim();
+  if(!q||typeof fetch!=='function')return;
+  try{
+    const url='https://geocoding-api.open-meteo.com/v1/search?'+new URLSearchParams({name:q,count:'1',language:'zh',format:'json'});
+    const r=await fetch(url,{signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(7000):undefined});
+    if(!r.ok)return;
+    const j=await r.json();
+    const p=j?.results?.[0];
+    if(!p||!Number.isFinite(Number(p.latitude))||!Number.isFinite(Number(p.longitude)))return;
+    const item=(state.wishlist||[]).find(x=>String(x.id)===String(todoId));
+    if(!item||vtwTodoHasCoords(item))return;
+    item.lat=Number(p.latitude);
+    item.lng=Number(p.longitude);
+    if(!item.country&&p.country)item.country=p.country;
+    persist();
+    if(active==='decisions')renderWishlist();
+    if(active==='atlas')atlasRenderHome();
+  }catch{}
+}
 function vtwSyncWishlistUpdates(targetState=state){
   let changed=false;
   if(!Array.isArray(targetState.wishlist)||!targetState.wishlistSeeded_20261124_v2){
@@ -2621,6 +2745,7 @@ function vtwSyncWishlistUpdates(targetState=state){
     targetState.wishlist=OBSIDIAN_WISHLIST_SEED.map(s=>({...s,done:existingDone.has(s.id)?existingDone.get(s.id):s.done}));
     targetState.wishlistSeeded_20261124_v2=true;
     targetState.yakitoriTodo20261128=true;
+    targetState.todoMapCoords20261129=true;
     changed=true;
   }
   if(!targetState.yakitoriTodo20261128){
@@ -2628,6 +2753,28 @@ function vtwSyncWishlistUpdates(targetState=state){
     const exists=targetState.wishlist.some(x=>x.id==='w-9'||String(x.title||'').trim()==='上海居酒屋烧鸟店 学徒学习手艺');
     if(item&&!exists)targetState.wishlist.push({...item});
     targetState.yakitoriTodo20261128=true;
+    changed=true;
+  }
+  if(!targetState.todoMapCoords20261129){
+    const seedById=new Map(OBSIDIAN_WISHLIST_SEED.map(s=>[s.id,s]));
+    for(const item of targetState.wishlist){
+      if(!item)continue;
+      const seed=seedById.get(item.id)||OBSIDIAN_WISHLIST_SEED.find(s=>s.title===item.title);
+      if(seed){
+        if(!vtwTodoHasCoords(item)){item.lat=seed.lat;item.lng=seed.lng;}
+        if(!item.country&&seed.country)item.country=seed.country;
+        if(!item.zoom&&seed.zoom)item.zoom=seed.zoom;
+        if(!item.mapLabel&&seed.mapLabel)item.mapLabel=seed.mapLabel;
+      }else if(!vtwTodoHasCoords(item)&&(item.place||item.title)){
+        const matched=vtwMatchLocalPlaceCoords(item.place,item.title);
+        if(matched){
+          item.lat=matched.lat;item.lng=matched.lng;
+          if(!item.country&&matched.country)item.country=matched.country;
+          if(!item.zoom&&matched.zoom)item.zoom=matched.zoom;
+        }
+      }
+    }
+    targetState.todoMapCoords20261129=true;
     changed=true;
   }
   if(changed&&targetState===state){
@@ -2639,9 +2786,12 @@ vtwSyncWishlistUpdates();
 function renderWishlist(){
   const wishes=state.wishlist||[];
   const doneCount=wishes.filter(x=>x.done).length;
-  if($('wishlistCounter'))$('wishlistCounter').textContent=`TODO ${doneCount} / ${wishes.length}`;
+  const locatedCount=wishes.filter(vtwTodoHasCoords).length;
+  if($('wishlistCounter'))$('wishlistCounter').textContent=`TODO ${doneCount} / ${wishes.length} · 地图 ${locatedCount} 处`;
   if($('wishlistBox')){
-    $('wishlistBox').innerHTML=wishes.map(w=>`<article class="wish-card ${w.done?'done':''}">
+    $('wishlistBox').innerHTML=wishes.map(w=>{
+      const hasGeo=vtwTodoHasCoords(w);
+      return `<article class="wish-card ${w.done?'done':''}">
       <label class="wish-check-wrap">
         <input type="checkbox" class="check" data-wish-check="${esc(w.id)}" ${w.done?'checked':''}>
         <span class="wish-title">${esc(w.title)}</span>
@@ -2649,9 +2799,12 @@ function renderWishlist(){
       <div class="wish-meta-right">
         ${w.place?`<span>📍 ${esc(w.place)}</span>`:''}
         <span class="tag ${w.done?'':'orange'}" style="font-size:10.5px;padding:2px 7px;white-space:nowrap">${esc(w.cat||'待办')}</span>
+        ${hasGeo?`<button type="button" class="btn tiny" style="padding:2px 7px;font-size:10.5px" data-todo-locate="${esc(w.id)}" title="在地图上定位此 TODO">🗺️ 地图</button>`:`<button type="button" class="btn tiny ghost" style="padding:2px 7px;font-size:10.5px" data-todo-edit="${esc(w.id)}" title="绑定地图坐标">📍 标点</button>`}
+        <button type="button" class="btn tiny ghost" style="padding:2px 6px;font-size:10.5px" data-todo-edit="${esc(w.id)}" title="编辑待办与位置">✎</button>
         <button type="button" class="btn tiny ghost" style="padding:2px 6px;font-size:10.5px" data-remove-wish="${esc(w.id)}">删除</button>
       </div>
-    </article>`).join('');
+    </article>`;
+    }).join('');
   }
 }
 function download(name,content,mime){const blob=new Blob([content],{type:mime});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
@@ -2665,7 +2818,7 @@ document.addEventListener('click',e=>{
   target.focus({preventScroll:true});
   target.scrollIntoView({block:'start'});
 });
-document.addEventListener('click',e=>{let x=e.target.closest('[data-nav-routes-toggle]');if(x){navTripsOpen=!navTripsOpen;renderNav();return}x=e.target.closest('[data-nav-route]');if(x){navTripsOpen=true;view(x.dataset.navRoute);return}x=e.target.closest('[data-nav-trip]');if(x){navTripsOpen=true;atlasTripId=x.dataset.navTrip;view('trips');return}x=e.target.closest('[data-view]');if(x){view(x.dataset.view);return}x=e.target.closest('[data-wish-cat]');if(x){wishFilterCat=x.dataset.wishCat;renderWishlist();return}x=e.target.closest('[data-remove-wish]');if(x){state.wishlist=(state.wishlist||[]).filter(w=>String(w.id)!==String(x.dataset.removeWish));persist();renderWishlist();return}x=e.target.closest('[data-remove-leg]');if(x){state.legs.splice(Number(x.dataset.removeLeg),1);persist();renderRoute();return}});
+document.addEventListener('click',e=>{let x=e.target.closest('[data-nav-routes-toggle]');if(x){navTripsOpen=!navTripsOpen;renderNav();return}x=e.target.closest('[data-nav-route]');if(x){navTripsOpen=true;view(x.dataset.navRoute);return}x=e.target.closest('[data-nav-trip]');if(x){navTripsOpen=true;atlasTripId=x.dataset.navTrip;view('trips');return}x=e.target.closest('[data-view]');if(x){view(x.dataset.view);return}x=e.target.closest('[data-wish-cat]');if(x){wishFilterCat=x.dataset.wishCat;renderWishlist();return}x=e.target.closest('[data-remove-wish]');if(x){const rid=String(x.dataset.removeWish);state.wishlist=(state.wishlist||[]).filter(w=>String(w.id)!==rid);if(typeof atlasSelectedTodoId==='string'&&atlasSelectedTodoId===rid)atlasSelectedTodoId='';persist();renderWishlist();return}x=e.target.closest('[data-remove-leg]');if(x){state.legs.splice(Number(x.dataset.removeLeg),1);persist();renderRoute();return}});
 document.addEventListener('change',e=>{let t=e.target,ds=t.dataset; if(ds.wishCheck){const w=(state.wishlist||[]).find(x=>String(x.id)===String(ds.wishCheck));if(w){w.done=t.checked;persist();renderWishlist();}return}if(ds.leg!==undefined){state.legs[+ds.leg][ds.key]=t.value;persist();return}if(ds.budgetMode!==undefined){state.budget[+ds.budgetMode].mode=t.value;persist();renderBudget();return}if(ds.budgetPrice!==undefined){state.budget[+ds.budgetPrice].price=nnum(t.value);persist();renderBudget();return}if(ds.gearCheck){state.gear.find(x=>x.id===ds.gearCheck).selected=t.checked;persist();renderGear();return}if(ds.gearWeight){state.gear.find(x=>x.id===ds.gearWeight).weightKg=t.value.trim()===''?null:Math.max(0,nnum(t.value));persist();renderGear();return}if(ds.gearPrice){state.gear.find(x=>x.id===ds.gearPrice).price=t.value.trim()===''?null:nnum(t.value);persist();renderGear();return}if(ds.weight){state.weights[ds.weight]=nnum(t.value);persist();renderLoad();return}
 switch(t.id){case'startDate':state.windowStart=t.value;break;case'endDate':state.windowEnd=t.value;break;case'duration':state.days=Math.round(nnum(t.value));break;case'reservePct':state.reserve=nnum(t.value);break;case'waterL':state.water=nnum(t.value);break;case'foodKg':state.food=nnum(t.value);break;case'bagSelect':state.bag=t.value;break;case'bagIncluded':state.bagIncluded=t.checked;break;default:return}persist();render()});
 $('addLeg').onclick=()=>{state.legs.push({id:Date.now(),region:'亚洲',country:'',city:'',from:'',to:'',note:''});persist();renderRoute()};
@@ -2677,15 +2830,26 @@ if($('addWishBtn'))$('addWishBtn').onclick=()=>{
   const title=$('newWishTitle').value.trim();
   if(!title)return;
   const cat=$('newWishCat')?.value||'户外极限';
-  const quote=$('newWishQuote')?.value.trim()||'';
+  const place=$('newWishQuote')?.value.trim()||'';
   if(!Array.isArray(state.wishlist))state.wishlist=[];
-  state.wishlist.unshift({id:'w-'+Date.now(),cat,title,quote:'',source:'',place:quote,done:false});
+  const newId='w-'+Date.now();
+  const matched=vtwMatchLocalPlaceCoords(place,title);
+  const item={id:newId,cat,title,quote:'',source:'',place,done:false};
+  if(matched){
+    item.lat=matched.lat;
+    item.lng=matched.lng;
+    if(matched.country)item.country=matched.country;
+    if(matched.zoom)item.zoom=matched.zoom;
+  }
+  state.wishlist.unshift(item);
   $('newWishTitle').value='';
   if($('newWishQuote'))$('newWishQuote').value='';
   persist();
   renderWishlist();
+  if(!matched&&place)vtwGeocodeTodoAsync(newId,place);
 };
 if($('newWishTitle'))$('newWishTitle').addEventListener('keydown',e=>{if(e.key==='Enter')$('addWishBtn')?.click()});
+if($('newWishQuote'))$('newWishQuote').addEventListener('keydown',e=>{if(e.key==='Enter')$('addWishBtn')?.click()});
 $('exportJson').onclick=()=>download('我的旅行地图_数据备份.json',JSON.stringify({version:VERSION,exportedAt:new Date().toISOString(),state},null,2),'application/json');
 $('exportCsv').onclick=()=>{let rows=[['类别','装备','纳入预算','承担方','价格元','价格类别','状态'],...state.gear.map(x=>[x.group,x.name,x.selected?'是':'否',x.fund==='family'?'家庭':'个人',x.price??'',x.type,x.status]),['背包',bag().name,state.bagIncluded?'是':'否','个人',bag().price,'对应选定候选',bag().note]];download('2027装备清单.csv','\ufeff'+rows.map(x=>x.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8')};
 $('importJson').onchange=async e=>{let f=e.target.files?.[0];if(!f)return;try{let data=JSON.parse(await f.text());if(!data.state||!Array.isArray(data.state.legs)||!Array.isArray(data.state.gear))throw Error('格式不正确');if(!confirm('导入将覆盖当前保存的数据，继续吗？'))return;state=Object.assign(init(),data.state);vtwAddRequestedVisits(state);vtwSeedAuroraRoute(state);vtwSyncGearUpdates(state);vtwSyncWishlistUpdates(state);trRouteId=storedTrace();trIndex=0;trFocusedCountry='';if(!Array.isArray(state.pins))state.pins=[];if(!Array.isArray(state.doneGoodieIds))state.doneGoodieIds=[];if(!state.customGoodies||typeof state.customGoodies!=='object')state.customGoodies={};if(!state.routeLayers)state.routeLayers={silk:true,mediterranean:true,ancient:true};atlasDataRev++;persist();view('map');alert('导入成功')}catch(err){alert('导入失败：'+err.message)}finally{e.target.value=''}};
@@ -3961,9 +4125,10 @@ const ATLAS_HOME=[25,24];
 const ATLAS_BASE_SHANGHAI={name:'上海',country:'中国',lat:31.2304,lng:121.4737};
 let atlasTripId=ATLAS_LOOP, atlasSelected='', atlasEditor=null, atlasBoundary=null;
 let atlasMap=null, atlasReady=false, atlasMapRequested=false, atlasMapContext='';
-let atlasWorldLayer=null, atlasChinaLayer=null, atlasAdmin1Layer=null, atlasMajorCitiesLayer=null, atlasStoryTrackLayer=null, atlasWishLayer=null, atlasTravelLayer=null, atlasRouteLayer=null, atlasPinsLayer=null, atlasDistrictLayer=null, atlasResizeObserver=null;
-let atlasDrilledCountry=null, atlasPreDrillView=null, atlasMajorCityEntries=[], atlasWishLabelEntries=[], atlasDistrictEntries=[], atlasSelectedDistrictId='', atlasDistrictRenderKey='', atlasTravelZoomTier=-1, vtwBooted=false;
+let atlasWorldLayer=null, atlasChinaLayer=null, atlasAdmin1Layer=null, atlasMajorCitiesLayer=null, atlasStoryTrackLayer=null, atlasWishLayer=null, atlasTodoLayer=null, atlasTravelLayer=null, atlasRouteLayer=null, atlasPinsLayer=null, atlasDistrictLayer=null, atlasResizeObserver=null;
+let atlasDrilledCountry=null, atlasPreDrillView=null, atlasMajorCityEntries=[], atlasWishLabelEntries=[], atlasTodoLabelEntries=[], atlasDistrictEntries=[], atlasSelectedDistrictId='', atlasDistrictRenderKey='', atlasTravelZoomTier=-1, vtwBooted=false;
 let atlasSpotlightId='', atlasSpotlightPhotoIdx=0, atlasWishPreView=null, atlasWishTheme='all', atlasUploadedWishPhoto='';
+let atlasSelectedTodoId='', atlasTodoFocusOnly=false;
 let atlasFeatures={type:'FeatureCollection',features:[]}, atlasVisibleStops=new Map();
 let atlasLayerMode='all', atlasSelectedVisit=null;
 const atlasGeoCache=new Map(), atlasBoundaryCache=new Map(), atlasProvinceCache=new Map();
@@ -4226,7 +4391,7 @@ function atlasUpdateZoomClass(){
   const shell=$('atlasMapShell');
   if(!shell||!atlasMap)return;
   const z=atlasMap.getZoom();
-  shell.classList.toggle('is-macro',z<4&&atlasWishTheme==='all'&&atlasSeasonFilter==='all');
+  shell.classList.toggle('is-macro',z<4&&atlasWishTheme==='all'&&atlasSeasonFilter==='all'&&!atlasTodoFocusOnly);
   shell.classList.toggle('is-street-zoom',z>=14);
   shell.classList.toggle('caps-hidden',true);
 }
@@ -5664,8 +5829,27 @@ function atlasGoodiesSectionsHtml(goods,customKey,placeLabel){
 function atlasJumpBarHtml(goods,hasGuide){
   return `<nav class="vtw-jump-bar"><button type="button" class="vtw-jump-pill" data-vtw-jump="vtwSecTop">📍 概览</button><button type="button" class="vtw-jump-pill" data-vtw-jump="vtwSecFood">🍜 必吃美食 (${goods.gourmet.length})</button><button type="button" class="vtw-jump-pill" data-vtw-jump="vtwSecSouv">🎁 纪念品 (${goods.souvenirs.length})</button>${hasGuide?'<button type="button" class="vtw-jump-pill" data-vtw-jump="vtwSecGuide">📖 攻略 / 机位</button>':''}</nav>`;
 }
+function atlasMapTodos(){
+  return (Array.isArray(state.wishlist)?state.wishlist:[]).filter(vtwTodoHasCoords).map(t=>({
+    ...t,
+    lat:Number(t.lat),
+    lng:Number(t.lng)
+  }));
+}
+function atlasTodoMapLabel(todo){
+  if(!todo)return '';
+  if(todo.mapLabel&&String(todo.mapLabel).trim())return String(todo.mapLabel).trim();
+  const title=String(todo.title||'').trim();
+  const core=title.split(/[（(·]/)[0].trim()||title;
+  return core.slice(0,11);
+}
 function atlasRerenderSheet(){
   if(atlasLastSheet?.type==='region')atlasRenderRegionSheet(atlasLastSheet.ctx);
+  else if(atlasLastSheet?.type==='todo'){
+    const t=(state.wishlist||[]).find(x=>String(x.id)===String(atlasSelectedTodoId||atlasLastSheet.todo?.id));
+    if(t)atlasRenderTodoInfo(t);
+    else atlasRenderPlaceInfo(atlasSelectedPlace());
+  }
   else if(atlasLastSheet?.type==='place'){
     const data=atlasCombinedFootprints();
     const p=atlasSelectedPlace(data)||atlasLastSheet.place;
@@ -5677,7 +5861,8 @@ function atlasRenderRegionSheet(ctx){
   if(!panel||!ctx)return;
   atlasLastSheet={type:'region',ctx};
   const data=atlasCombinedFootprints();
-  let title='',sub='',country='',matchFn=null,customKey='',strip='',wishes=[],cities=[],seasonLine='';
+  const allTodos=atlasMapTodos();
+  let title='',sub='',country='',matchFn=null,customKey='',strip='',wishes=[],cities=[],todos=[],seasonLine='';
   if(ctx.kind==='region-patch'||ctx.kind==='jp-reg'){
     const a3=ctx.a3||'JPN';
     const meta=ATLAS_COUNTRY_LOCKON_META[a3];
@@ -5691,6 +5876,10 @@ function atlasRenderRegionSheet(ctx){
     const isTargetCountry=c=>c.country===country||(a3==='CHN'&&c.province&&CHINA_PROV_REGION_MAP[c.province]===r.id);
     wishes=data.wishSpots.filter(c=>isTargetCountry(c)&&(a3==='CHN'&&c.province?CHINA_PROV_REGION_MAP[c.province]===r.id:inB(c)));
     cities=data.allCities.filter(c=>!c.isWish&&isTargetCountry(c)&&(a3==='CHN'&&c.province?CHINA_PROV_REGION_MAP[c.province]===r.id:inB(c)));
+    todos=allTodos.filter(t=>{
+      const tProv=atlasDetectProvince({country:t.country||country,name:t.place||t.title,lat:t.lat,lng:t.lng});
+      return isTargetCountry({country:t.country,province:tProv})&&(a3==='CHN'&&tProv?CHINA_PROV_REGION_MAP[tProv]===r.id:inB(t));
+    });
     strip=`<div class="vtw-pref-strip"><div class="vtw-pref-strip-title"><span>${a3==='JPN'?'🗾 都道府县 / 重点城市快切':a3==='CHN'?'🏙️ 片区重点城市快切':'🗺️ 片区重点城市 / 州快切'}</span><button type="button" class="btn tiny ghost" data-lockon-back="${a3}">← ${esc(country)}全图</button></div>
       <div class="vtw-pref-list">${r.prefs.map(p=>`<button type="button" class="vtw-pref-btn" data-pref-jump="${esc(p.join('|'))}">${esc(p[0])}</button>`).join('')}</div></div>`;
   }else if(ctx.kind==='cn-prov'){
@@ -5699,6 +5888,7 @@ function atlasRenderRegionSheet(ctx){
     const names=cities.map(c=>c.name);
     matchFn=kn=>names.some(n=>n.includes(kn)||kn.includes(n));
     wishes=data.wishSpots.filter(w=>w.province===ctx.name);
+    todos=allTodos.filter(t=>(t.country==='中国'||!t.country)&&atlasDetectProvince({country:'中国',name:t.place||t.title,lat:t.lat,lng:t.lng})===ctx.name);
     sub=`${cities.filter(c=>c.visited).length} 城已到访 · ${cities.filter(c=>!c.visited).length} 城计划中 · 再点该省收回到全国`;
     strip=`<div class="vtw-pref-strip"><div class="vtw-pref-strip-title"><span>🏙️ 省内足迹城市</span><button type="button" class="btn tiny ghost" data-lockon-back="CHN">← 中国全图</button></div>${cities.length?`<div class="vtw-pref-list">${cities.map(c=>`<button type="button" class="vtw-pref-btn" data-atlas-focus-only="${esc(c.id)}">${c.visited?'✓':'🧭'} ${esc(c.name)}</button>`).join('')}</div>`:''}</div>`;
   }else{
@@ -5707,7 +5897,8 @@ function atlasRenderRegionSheet(ctx){
     const inC=c=>c.country===ctx.nameZh||(fp&&atlasMatchWorldFeature(c.country,fp));
     cities=data.allCities.filter(c=>!c.isWish&&inC(c));
     wishes=data.wishSpots.filter(inC);
-    sub=`${ctx.nameEn||''} · ${cities.filter(c=>c.visited).length} 城已到访 · ✦ ${wishes.length} 处想去`;
+    todos=allTodos.filter(t=>inC({country:t.country||''})||(ctx.nameZh==='中国'&&/^中国/.test(t.place||'')));
+    sub=`${ctx.nameEn||''} · ${cities.filter(c=>c.visited).length} 城已到访 · ✦ ${wishes.length} 处想去${todos.length?` · ☑️ ${todos.length} 项 TODO`:''}`;
     if(atlasHasLockOnRegions(ctx.a3)){
       const meta=ATLAS_COUNTRY_LOCKON_META[ctx.a3];
       strip=`<div class="vtw-pref-strip"><div class="vtw-pref-strip-title"><span>${esc(meta.label)}（点击放大片区${ctx.a3==='CHN'?' · 或直接点击省份':''}）</span></div><div class="vtw-pref-list">${meta.regions.map(r=>`<button type="button" class="vtw-pref-btn" style="border-color:${r.tone}" data-lockon-region="${ctx.a3}|${r.id}">${esc(r.name)}</button>`).join('')}</div></div>`;
@@ -5724,6 +5915,8 @@ function atlasRenderRegionSheet(ctx){
       ${seasonLine?`<div style="margin-top:6px"><span class="season-badge-pill">${esc(seasonLine)}</span></div>`:''}
     </div>
     ${strip}
+    ${todos.length?`<section class="goodie-sec"><div class="goodie-sec-head"><strong>☑️ 该区域 TODO <span class="muted small">(${todos.length})</span></strong></div>
+      <div class="vtw-pref-list">${todos.map(t=>`<button type="button" class="vtw-pref-btn" data-todo-locate="${esc(t.id)}">${t.done?'✓':'☐'} ${esc(atlasTodoMapLabel(t))}</button>`).join('')}</div></section>`:''}
     ${wishShown.length?`<section class="goodie-sec" id="vtwSecGuide"><div class="goodie-sec-head"><strong>✦ 想去地点 <span class="muted small">(${wishShown.length}${sm?' · '+esc(sm.icon+sm.short):''})</span></strong></div>
       <div class="vtw-pref-list">${wishShown.map(w=>`<button type="button" class="vtw-pref-btn" data-wish-goto="${esc(w.id)}" title="${esc(atlasGetSpotSeasonInfo?.(w)?.badge||'')}">✦ ${esc(w.name.split(/[·（(]/)[0].trim().slice(0,14))}</button>`).join('')}</div></section>`:''}
     ${atlasGoodiesSectionsHtml(goods,customKey,title)}`;
@@ -5976,6 +6169,7 @@ function atlasMount(){
  atlasPinsLayer=L.featureGroup().addTo(atlasMap);
  atlasStoryTrackLayer=L.featureGroup().addTo(atlasMap);
  atlasWishLayer=L.featureGroup().addTo(atlasMap);
+ atlasTodoLayer=L.featureGroup().addTo(atlasMap);
  atlasMajorCitiesLayer=L.featureGroup().addTo(atlasMap);
  atlasDistrictLayer=L.featureGroup().addTo(atlasMap);
  atlasCapsuleLayer=L.featureGroup().addTo(atlasMap);
@@ -6000,8 +6194,9 @@ function atlasMount(){
      atlasRefreshTravelZoomStyle();
      atlasRenderVisibleDistricts();
      if(atlasMajorCityEntries.length)layoutMajorCityLabels(atlasMap,atlasMajorCityEntries);
-     const isMacro=atlasMap.getZoom()<4&&atlasWishTheme==='all'&&atlasSeasonFilter==='all';
-     if(atlasWishLabelEntries.length&&!isMacro)layoutMajorCityLabels(atlasMap,atlasWishLabelEntries);
+     const isMacro=atlasMap.getZoom()<4&&atlasWishTheme==='all'&&atlasSeasonFilter==='all'&&!atlasTodoFocusOnly;
+     const combinedLabelEntries=isMacro?atlasTodoLabelEntries:[...atlasTodoLabelEntries,...atlasWishLabelEntries];
+     if(combinedLabelEntries.length)layoutMajorCityLabels(atlasMap,combinedLabelEntries);
      if(!isMacro)atlasHydrateVisibleWishAvatars();
      atlasLayoutCapsules();
    });
@@ -6150,6 +6345,7 @@ function atlasClickWishNode(spotId,clickedLng=null){
     atlasWishPreView={center:atlasMap.getCenter(),zoom:atlasMap.getZoom()};
   }
   if(atlasDrilledCountry)atlasClearCountryDrill(false);
+  atlasSelectedTodoId='';
   atlasSelected=spot.id;
   atlasSpotlightId=spot.id;
   atlasSpotlightPhotoIdx=0;
@@ -6166,9 +6362,63 @@ function atlasClickWishNode(spotId,clickedLng=null){
   atlasRenderPlaceInfo(spot);
   atlasRenderWishSpotlight(spot);
 }
+function atlasRenderTodoInfo(todo){
+  const panel=$('atlasVisitInfo');
+  if(!panel||!todo)return;
+  atlasLastSheet={type:'todo',todo};
+  const hasGeo=vtwTodoHasCoords(todo);
+  const lat=hasGeo?Number(todo.lat):null,lng=hasGeo?Number(todo.lng):null;
+  const distKm=hasGeo?Math.round(atlasHaversineKm(ATLAS_BASE_SHANGHAI,{lat,lng})):0;
+  const gmapLink=hasGeo?`https://www.google.com/maps?q=${lat},${lng}`:'';
+  const svLink=hasGeo?`https://www.google.com/maps?q=&layer=c&cbll=${lat},${lng}&cbp=11,0,0,0,0`:'';
+  const allTodos=atlasMapTodos();
+  panel.innerHTML=`<div class="atlas-detail-hero" id="vtwSecTop">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span class="atlas-kpi-badge ${todo.done?'visited':'todo'}">${todo.done?'✓ 已完成 TODO':'☑️ 待办 TODO'}</span>
+        <span class="wish-tag">${esc(todo.cat||'待办')}</span>
+      </div>
+      ${hasGeo?`<span class="muted small">${Math.abs(lat).toFixed(2)}°${lat>=0?'N':'S'}, ${Math.abs(lng).toFixed(2)}°${lng>=0?'E':'W'} · 距沪 ${distKm.toLocaleString('zh-CN')} km</span>`:''}
+    </div>
+    <h3>${todo.done?'✓ ':'☑️ '}${esc(todo.title)}</h3>
+    <div class="muted small">${todo.place?`📍 ${esc(todo.place)}`:''}${todo.country&&!String(todo.place||'').includes(todo.country)?` · ${esc(todo.country)}`:''}</div>
+    <div class="right" style="margin-top:8px">
+      <button type="button" class="btn tiny ${todo.done?'':'primary'}" data-todo-toggle="${esc(todo.id)}">${todo.done?'↺ 标为未完成':'✓ 标为已完成'}</button>
+      ${hasGeo?`<button type="button" class="btn tiny" data-todo-locate="${esc(todo.id)}">🔍 地图放大聚焦</button>
+      <a class="btn tiny" href="${esc(gmapLink)}" target="_blank" rel="noopener" style="text-decoration:none">📍 Google地图</a>
+      <a class="btn tiny" href="${esc(svLink)}" target="_blank" rel="noopener" style="text-decoration:none">360° 街景</a>`:''}
+      <button type="button" class="btn tiny" data-todo-edit="${esc(todo.id)}">✎ 编辑</button>
+      <button type="button" class="btn tiny" data-todo-new>＋ 新增 TODO</button>
+      <button type="button" class="btn tiny ghost" data-view="decisions">📋 全部 TODO</button>
+    </div>
+  </div>
+  ${(todo.quote||todo.source)?`<div style="margin-top:8px;padding:10px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:12.5px;line-height:1.65">${todo.quote?`<div>${esc(todo.quote)}</div>`:''}${todo.source?`<div class="muted small" style="margin-top:4px">来源：${esc(todo.source)}</div>`:''}</div>`:''}
+  ${allTodos.length?`<div class="vtw-pref-strip" style="margin-top:9px"><div class="vtw-pref-strip-title"><span>☑️ 全部地图 TODO (${allTodos.filter(x=>x.done).length}/${allTodos.length} 已完成 · 点击切换定位)</span><button type="button" class="btn tiny ghost" data-atlas-todo-filter>${atlasTodoFocusOnly?'显示全部图层':'仅看 TODO'}</button></div><div class="vtw-pref-list">${allTodos.map(t=>`<button type="button" class="vtw-pref-btn ${String(t.id)===String(todo.id)?'is-on':''}" data-todo-locate="${esc(t.id)}">${t.done?'✓':'☐'} ${esc(atlasTodoMapLabel(t))}</button>`).join('')}</div></div>`:''}`;
+}
+function atlasClickTodoNode(todoId,clickedLng=null){
+  atlasSetPolar(false);
+  atlasCloseWishSpotlight(false);
+  const todo=atlasMapTodos().find(t=>String(t.id)===String(todoId));
+  if(!todo||!atlasMap)return;
+  if(atlasDrilledCountry&&(!todo.country||atlasDrilledCountry.nameZh!==todo.country))atlasClearCountryDrill(false);
+  atlasSelectedTodoId=todo.id;
+  atlasSelected='';
+  const lonOffset=clickedLng!==null?(clickedLng>180?360:clickedLng<-180?-360:0):0;
+  const targetZoom=Math.max(atlasMap.getZoom?.()||0,todo.zoom||11);
+  const [tLat,tLng]=atlasMapCoord(todo.lat,todo.lng);
+  if(typeof atlasMap.flyTo==='function'){
+    atlasMap.flyTo([tLat,tLng+lonOffset],targetZoom,{duration:.65});
+  }else{
+    atlasMap.setView([tLat,tLng+lonOffset],targetZoom,{animate:true});
+  }
+  atlasRenderTodoInfo(todo);
+  const data=atlasCombinedFootprints();
+  atlasShowMap('atlasHomeMap','home',data.visitedCities,data);
+}
 
 function atlasSetLayerMode(mode){
   atlasLayerMode=mode;
+  atlasTodoFocusOnly=false;
   document.querySelectorAll('[data-atlas-mode]').forEach(button=>
     button.setAttribute('aria-pressed',String(button.dataset.atlasMode===mode)));
   atlasCloseWishSpotlight(false);
@@ -6186,7 +6436,9 @@ function atlasRenderHome(){
   const data=atlasCombinedFootprints();
   const stats=atlasComputeStats(data);
   const visits=data.visitedCities;
-  $('atlasSummary').textContent=`已踏足 ${stats.visitedCountries.size} 国 · 点亮中国 ${stats.visitedProvinces.size}/34 省级行政区 · 到访 ${visits.length} 城 · 2027 计划 +${data.plannedCities.length} 城 · ✦ 想去地点 ${data.wishSpots.length} 处`;
+  const allTodos=Array.isArray(state.wishlist)?state.wishlist:[];
+  const todoDone=allTodos.filter(x=>x.done).length;
+  $('atlasSummary').textContent=`已踏足 ${stats.visitedCountries.size} 国 · 点亮中国 ${stats.visitedProvinces.size}/34 省级行政区 · 到访 ${visits.length} 城 · 2027 计划 +${data.plannedCities.length} 城 · ✦ 想去地点 ${data.wishSpots.length} 处 · ☑️ TODO ${todoDone}/${allTodos.length}`;
 
   atlasRenderDashboard(data,stats);
   atlasRenderMapQuickBar(data);
@@ -6200,6 +6452,10 @@ function atlasRenderHome(){
   if(selectedObj)atlasSelected=selectedObj.id;
   if(atlasLastSheet?.type==='region'&&atlasLastSheet.ctx){
     atlasRenderRegionSheet(atlasLastSheet.ctx);
+  }else if(atlasSelectedTodoId){
+    const curTodo=(state.wishlist||[]).find(t=>String(t.id)===String(atlasSelectedTodoId));
+    if(curTodo)atlasRenderTodoInfo(curTodo);
+    else{atlasSelectedTodoId='';atlasRenderPlaceInfo(selectedObj);}
   }else{
     atlasRenderPlaceInfo(selectedObj);
   }
@@ -6328,7 +6584,16 @@ function atlasRenderPlaceInfo(place){
   if(!panel)return;
   if(!place){
     atlasLastSheet=null;
-    panel.innerHTML='<h3>到访记录</h3><p class="muted">在地图上选择一个已到访城市，查看那次旅行的记录和照片。</p>';
+    const allTodos=atlasMapTodos();
+    const pendingCount=allTodos.filter(t=>!t.done).length;
+    panel.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+      <div><h3>到访记录 &amp; 地图 TODO</h3><p class="muted" style="margin:2px 0 0">在地图上点击已到访城市、想去地点或橙色 ☑️ TODO 方块，即可查看详情与打卡。</p></div>
+      <div class="right" style="gap:6px">
+        ${allTodos.length?`<button type="button" class="btn tiny" data-atlas-todo-filter>☑️ 查看地图 TODO (${pendingCount} 待办)</button>`:''}
+        <button type="button" class="btn tiny primary" data-todo-new>＋ 新增 TODO</button>
+        <button type="button" class="btn tiny ghost" data-view="decisions">📋 TODO 清单</button>
+      </div>
+    </div>`;
     return;
   }
   atlasLastSheet={type:'place',place};
@@ -6655,23 +6920,26 @@ function atlasShowMap(host,context,stops,combinedData=null){
     }
     const showVisited=atlasLayerMode==='all'||atlasLayerMode==='visited';
     const showPlanned=atlasLayerMode==='all'||atlasLayerMode==='planned';
-    const showWish=(atlasLayerMode==='all'||atlasLayerMode==='wish')&&($('atlasToggleWish')?$('atlasToggleWish').checked:true);
+    const showWish=!atlasTodoFocusOnly&&(atlasLayerMode==='all'||atlasLayerMode==='wish')&&($('atlasToggleWish')?$('atlasToggleWish').checked:true);
+    const showTodo=(atlasLayerMode==='all'||atlasTodoFocusOnly)&&($('atlasToggleTodo')?$('atlasToggleTodo').checked:true);
     const showWishLabels=atlasLayerMode==='wish'||atlasWishTheme!=='all'||atlasSeasonFilter!=='all';
-    const showPins=$('atlasTogglePins')?$('atlasTogglePins').checked:true;
-    const showRoutes=$('atlasToggleRoutes')?$('atlasToggleRoutes').checked:true;
+    const showPins=!atlasTodoFocusOnly&&($('atlasTogglePins')?$('atlasTogglePins').checked:true);
+    const showRoutes=!atlasTodoFocusOnly&&($('atlasToggleRoutes')?$('atlasToggleRoutes').checked:true);
 
     const activeStops=[
       ...(showVisited?data.visitedCities:[]),
       ...(showPlanned?data.plannedCities:[])
     ];
     const activeWishes=showWish?data.wishSpots.filter(w=>atlasMatchWishTheme(w,atlasWishTheme)&&(typeof atlasMatchSeason!=='function'||atlasMatchSeason(w,atlasSeasonFilter))):[];
+    const allTodos=Array.isArray(state.wishlist)?state.wishlist:[];
+    const activeTodos=showTodo?atlasMapTodos():[];
     atlasVisibleStops=new Map(data.allCities.filter(atlasPoints).map(stop=>[String(stop.id),stop]));
 
     // Refresh country & province base fills (skip when style inputs haven't changed)
     atlasRefreshStyleSnapshot(data);
     atlasApplyPolygonStyles(false);
 
-    const homeLayersSig=[atlasDataRev,atlasLayerMode,atlasWishTheme,atlasSeasonFilter,showPins,showRoutes,showWish,atlasBasemap==='zh_amap',atlasSelected,state.theme||''].join('|');
+    const homeLayersSig=[atlasDataRev,atlasLayerMode,atlasWishTheme,atlasSeasonFilter,showPins,showRoutes,showWish,showTodo,atlasTodoFocusOnly,atlasBasemap==='zh_amap',atlasSelected,atlasSelectedTodoId,state.theme||''].join('|');
     if(!changed&&atlasHomeLayersSig===homeLayersSig){
       atlasMap.invalidateSize({pan:false});
       if(!atlasBasemapApplied)atlasApplyBasemap(atlasBasemap,false);
@@ -6792,23 +7060,62 @@ function atlasShowMap(host,context,stops,combinedData=null){
         }
         atlasWishLabelEntries.push({city:wish,labelText:rawShort,isCap:isHeroAvatar,instances});
       }
-      atlasUpdateZoomClass();
-      const isMacro=atlasMap.getZoom()<4&&atlasWishTheme==='all'&&atlasSeasonFilter==='all';
-      if(atlasWishLabelTimer){clearTimeout(atlasWishLabelTimer);atlasWishLabelTimer=0;}
-      if(atlasWishLabelEntries.length&&!isMacro){
-        layoutMajorCityLabels(atlasMap,atlasWishLabelEntries);
-        atlasWishLabelTimer=setTimeout(()=>{atlasWishLabelTimer=0;layoutMajorCityLabels(atlasMap,atlasWishLabelEntries);},320);
+    }
+
+    // Refresh TODO markers & labels
+    if(atlasTodoLayer)atlasTodoLayer.clearLayers();
+    atlasTodoLabelEntries=[];
+    if(showTodo&&atlasTodoLayer){
+      const sortedTodos=[...activeTodos].sort((a,b)=>(String(b.id)===String(atlasSelectedTodoId)?1:0)-(String(a.id)===String(atlasSelectedTodoId)?1:0)||(Number(!!a.done)-Number(!!b.done)));
+      for(const todo of sortedTodos){
+        const isSel=String(todo.id)===String(atlasSelectedTodoId);
+        const isDone=!!todo.done;
+        const shortLabel=atlasTodoMapLabel(todo);
+        const tip=`${isDone?'✓ 已完成':'☐ TODO'} · [${todo.cat||'待办'}] ${todo.title}${todo.place?' · '+todo.place:''}（点击查看与标记完成）`;
+        const [tLat,tLng]=atlasMapCoord(todo.lat,todo.lng);
+        const instances=[];
+        for(const off of [-360,0,360]){
+          const m=L.marker([tLat,tLng+off],{
+            icon:L.divIcon({
+              className:`atlas-todo-pin dir-r ${isDone?'is-done':''} ${isSel?'is-selected':''}`,
+              html:`<span class="todo-gem">${isDone?'✓':'☐'}</span><span class="mc-label">${esc(shortLabel)}</span>`,
+              iconSize:[0,0],
+              iconAnchor:[0,0]
+            }),
+            zIndexOffset:isSel?4500:isDone?2800:3400
+          });
+          m.bindTooltip(esc(tip),{direction:'top',offset:[0,-12]});
+          m.on('click',ev=>{
+            L.DomEvent.stopPropagation(ev);
+            atlasClickTodoNode(todo.id,tLng+off);
+          });
+          m.addTo(atlasTodoLayer);
+          instances.push({marker:m,lat:tLat,lng:tLng+off});
+        }
+        atlasTodoLabelEntries.push({city:todo,labelText:shortLabel,isCap:true,instances});
       }
     }
 
+    atlasUpdateZoomClass();
+    const isMacro=atlasMap.getZoom()<4&&atlasWishTheme==='all'&&atlasSeasonFilter==='all'&&!atlasTodoFocusOnly;
+    const labelEntries=isMacro?atlasTodoLabelEntries:[...atlasTodoLabelEntries,...atlasWishLabelEntries];
+    if(atlasWishLabelTimer){clearTimeout(atlasWishLabelTimer);atlasWishLabelTimer=0;}
+    if(labelEntries.length){
+      layoutMajorCityLabels(atlasMap,labelEntries);
+      atlasWishLabelTimer=setTimeout(()=>{atlasWishLabelTimer=0;layoutMajorCityLabels(atlasMap,labelEntries);},320);
+    }
+
+    const todoDoneCount=allTodos.filter(x=>x.done).length;
+    const todoSwatch=showTodo?`<button type="button" class="map-todo-chip ${atlasTodoFocusOnly?'active':''}" data-atlas-todo-filter title="点击只看并聚焦全部 TODO 待办点位（再点恢复全部图层）"><i></i>TODO (${todoDoneCount}/${allTodos.length})</button>`:'';
     const routeSwatches=(showRoutes&&showPlanned)?plannedRoutes.map(r=>`<button type="button" class="atlas-route-chip" style="--rc:${r.color}" data-atlas-route-chip="${esc(r.id)}" title="悬停高亮「${esc(r.title)}」整条路线 · 点击进入「我的路线」详情"><i></i>${esc(r.shortTitle)}${r.isLoop?'':` (${r.stops.length})`}</button>`).join(''):'';
     const themeSwatches=showWish?atlasGetStorylines().map(sl=>{
       const act=atlasWishTheme==='line:'+sl.id||(sl.id==='line-acg'&&atlasWishTheme.startsWith('work:'));
       return `<button type="button" class="map-theme-chip ${act?'active':''}" style="--tc:${sl.color}" data-wish-theme="${act?'all':'line:'+esc(sl.id)}" title="${esc(sl.title)}"><i></i>${esc(sl.num)}</button>`;
     }).join(''):'';
     $('atlasMapLegend').innerHTML=`
-      ${showVisited?`<span><i class="atlas-swatch rect" style="background:${provVisColor};border:1px solid ${cityVisColor}"></i>已访 (${data.visitedCities.length})</span>`:''}
-      ${routeSwatches||(showPlanned?`<span><i class="atlas-swatch" style="background:${planDotColor};border:1px solid #fff"></i>规划站点 (${data.plannedCities.length})</span>`:'')}
+      ${showVisited&&!atlasTodoFocusOnly?`<span><i class="atlas-swatch rect" style="background:${provVisColor};border:1px solid ${cityVisColor}"></i>已访 (${data.visitedCities.length})</span>`:''}
+      ${routeSwatches||(showPlanned&&!atlasTodoFocusOnly?`<span><i class="atlas-swatch" style="background:${planDotColor};border:1px solid #fff"></i>规划站点 (${data.plannedCities.length})</span>`:'')}
+      ${todoSwatch}
       ${themeSwatches}
     `;
     atlasMap.invalidateSize({pan:false});
@@ -6830,6 +7137,7 @@ function atlasShowMap(host,context,stops,combinedData=null){
   atlasPinsLayer.clearLayers();
   if(atlasStoryTrackLayer)atlasStoryTrackLayer.clearLayers();
   if(atlasWishLayer)atlasWishLayer.clearLayers();
+  if(atlasTodoLayer)atlasTodoLayer.clearLayers();
   atlasCloseWishSpotlight(false);
   stops=stops.map(atlasVisitDisplayArea);
   const placed=stops.filter(atlasPoints);
@@ -6922,6 +7230,7 @@ function atlasSelectPlace(id,shouldFocusMap=true){
   const data=atlasCombinedFootprints();
   const place=atlasVisibleStops.get(String(id))||data.allCities.find(s=>String(s.id)===String(id));
   if(!place)return;
+  atlasSelectedTodoId='';
   if(place.isWish&&active==='atlas'){
     if(shouldFocusMap){
       if(atlasSpotlightId===place.id)atlasSpotlightId=''; // ensure card click always focuses & opens spotlight
@@ -6948,7 +7257,8 @@ function atlasFit(){
  let stops=[...atlasVisibleStops.values()];
  if(atlasMapContext==='home'){
    const data=atlasCombinedFootprints();
-   if(atlasLayerMode==='visited')stops=data.visitedCities;
+   if(atlasTodoFocusOnly)stops=atlasMapTodos();
+   else if(atlasLayerMode==='visited')stops=data.visitedCities;
    else if(atlasLayerMode==='planned')stops=data.plannedCities;
    else if(atlasLayerMode==='wish')stops=data.wishSpots.filter(w=>atlasMatchWishTheme(w,atlasWishTheme)&&(typeof atlasMatchSeason!=='function'||atlasMatchSeason(w,atlasSeasonFilter)));
    else stops=[...data.visitedCities,...data.plannedCities];
@@ -7016,6 +7326,23 @@ function atlasCompleteWish(wishId){
     date:new Date().toISOString().slice(0,10),
     note:`[圣地圆梦] ${spot.work?spot.work+' · ':''}${spot.summary||''}`
   },true);
+}
+function atlasOpenTodoEditor(existingTodo=null){
+  const t=existingTodo||{};
+  const cats=['户外极限','潜水','攀冰','雪山攀登','骑乘观赛','徒步','冬季赏雪','冬季远行','手艺学徒','旅行体验','生活目标'];
+  if(t.cat&&!cats.includes(t.cat))cats.unshift(t.cat);
+  atlasOpenDialog(existingTodo?'编辑 TODO 与地图位置':'新增 TODO 到地图',`<div class="atlas-form-grid">
+    ${atlasField('待办内容 *','title',t.title,'text','class="atlas-wide" required maxlength="120" placeholder="例如：去冰岛看极光 / 学冲浪"')}
+    <label><span>分类</span><input name="cat" list="atlasTodoCatList" value="${esc(t.cat||'户外极限')}" placeholder="选择或输入分类"><datalist id="atlasTodoCatList">${cats.map(c=>`<option value="${esc(c)}">`).join('')}</datalist></label>
+    ${atlasField('地点显示名称','place',t.place,'text','maxlength="80" placeholder="例如：冰岛 · 维克 / 中国 · 成都"')}
+    ${atlasField('国家或地区','country',t.country,'text','maxlength="60" placeholder="用于国家/省份统计与筛选"')}
+    <label><span>状态</span><span style="display:inline-flex;align-items:center;gap:6px;padding:6px 0"><input name="done" type="checkbox" class="check" ${t.done?'checked':''}> 已完成</span></label>
+    ${atlasField('纬度（选填，填后显示在地图上）','lat',vtwTodoHasCoords(t)?t.lat:'','number','step="any" min="-90" max="90"')}
+    ${atlasField('经度（选填）','lng',vtwTodoHasCoords(t)?t.lng:'','number','step="any" min="-180" max="180"')}
+    <div class="atlas-wide right"><button class="btn tiny" type="button" data-atlas-action="lookup-place">🔍 自动查找坐标</button><span class="muted small">根据「地点显示名称」检索经纬度</span></div>
+    <div id="atlasPlaceOptions" class="atlas-wide atlas-options" hidden></div>
+    <label class="atlas-wide"><span>备注 / 日记摘录（选填）</span><textarea name="quote" rows="2" placeholder="相关灵感、日期计划或日记摘录…">${esc(t.quote||'')}</textarea></label>
+  </div>`,{kind:'todo',todo:existingTodo});
 }
 
 function atlasField(label,name,value='',type='text',extra=''){
@@ -7157,8 +7484,9 @@ function atlasOverpass(query){
 async function atlasLookupPlace(button){
   const editor=atlasEditor;
   const form=$('atlasForm');
-  const query=form.elements.name.value.trim();
-  if(!query){$('atlasFormStatus').textContent='先输入城市名。';return;}
+  const isTodo=editor?.kind==='todo';
+  const query=(isTodo?(form.elements.place?.value||form.elements.title?.value):form.elements.name?.value||'').trim();
+  if(!query){$('atlasFormStatus').textContent=isTodo?'先输入地点名称或待办内容。':'先输入城市名。';return;}
   const options=$('atlasPlaceOptions');
   options.hidden=false;
   options.textContent='正在查找坐标…';
@@ -7177,12 +7505,16 @@ async function atlasLookupPlace(button){
       row.type='button';row.className='btn tiny';
       row.textContent=[...new Set([place.name,place.admin1,place.country].filter(Boolean))].join(' · ');
       row.onclick=()=>{
-        form.elements.name.value=place.name;
-        form.elements.country.value=place.country||form.elements.country.value;
+        if(isTodo){
+          if(!form.elements.place.value.trim())form.elements.place.value=place.country&&place.country!==place.name?`${place.country} · ${place.name}`:place.name;
+        }else if(form.elements.name){
+          form.elements.name.value=place.name;
+        }
+        if(form.elements.country)form.elements.country.value=place.country||form.elements.country.value;
         form.elements.lat.value=place.latitude;
         form.elements.lng.value=place.longitude;
         options.hidden=true;
-        $('atlasFormStatus').textContent='已填入坐标，可以继续查找城市边界。';
+        $('atlasFormStatus').textContent=isTodo?'已填入坐标，点击保存即可在地图上显示。':'已填入坐标，可以继续查找城市边界。';
       };
       options.append(row);
     }
@@ -7237,6 +7569,14 @@ function atlasGetSearchIndex(){
       f1:String(w.name||'').trim().toLowerCase(),f2:String(wk||'').trim().toLowerCase(),w2:0.85,
       f3:String(w.region||'').trim().toLowerCase(),w3:0.7,
       f4:String(w.country||'').trim().toLowerCase(),w4:0.5,bonus:20
+    });
+  }
+  for(const td of atlasMapTodos()){
+    entries.push({
+      item:{name:td.title,sub:[td.cat||'待办',td.place||td.country].filter(Boolean).join(' · '),lat:Number(td.lat),lng:Number(td.lng),zoom:td.zoom||11,kind:'todo',tag:td.done?'✓ TODO(完成)':'☑️ TODO',todoId:td.id},
+      f1:String(td.title||'').trim().toLowerCase(),f2:String(td.place||'').trim().toLowerCase(),w2:0.88,
+      f3:String(td.cat||'').trim().toLowerCase(),w3:0.65,
+      f4:String(td.country||'').trim().toLowerCase(),w4:0.5,bonus:24
     });
   }
   if(hasDetail){
@@ -7412,7 +7752,18 @@ function atlasFlyToSearchResult(item){
     $('atlasHomeMap')?.scrollIntoView({behavior:'smooth',block:'nearest'});
     return;
   }
-  if(item.placeId&&typeof atlasSelectPlace==='function')atlasSelectPlace(item.placeId,false);
+  if(item.kind==='todo'&&item.todoId){
+    const td=atlasMapTodos().find(x=>String(x.id)===String(item.todoId));
+    if(td){
+      atlasSelectedTodoId=td.id;atlasSelected='';
+      atlasCloseWishSpotlight(false);
+      atlasRenderTodoInfo(td);
+      const d=atlasCombinedFootprints();
+      atlasShowMap('atlasHomeMap','home',d.visitedCities,d);
+    }
+  }else if(item.placeId&&typeof atlasSelectPlace==='function'){
+    atlasSelectPlace(item.placeId,false);
+  }
   if($('atlasMapStatus'))$('atlasMapStatus').textContent=`🎯 已定位：${item.name}${item.sub?' · '+item.sub:''}`;
   $('atlasHomeMap')?.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
@@ -7592,6 +7943,46 @@ function atlasSaveForm(event){
     }
     atlasSelected=payload.id;
     atlasSpotlightId=payload.id;
+  }else if(atlasEditor.kind==='todo'){
+    const old=atlasEditor.todo;
+    const title=field('title');
+    if(!title){$('atlasFormStatus').textContent='请填写待办内容。';return;}
+    const latRaw=field('lat'), lngRaw=field('lng');
+    let position=null;
+    if(latRaw!==''||lngRaw!==''){
+      position=atlasFormCoordinates();
+      if(!position){$('atlasFormStatus').textContent='经纬度格式无效（纬度 -90~90，经度 -180~180），或两项同时留空。';return;}
+    }
+    const place=field('place'), country=field('country');
+    if(!Array.isArray(state.wishlist))state.wishlist=[];
+    const nextItem={
+      ...(old||{}),
+      id:old?.id||('w-'+Date.now()),
+      cat:field('cat')||'户外极限',
+      title,
+      place,
+      country,
+      quote:field('quote'),
+      source:old?.source||'',
+      done:data.has('done'),
+      lat:position?position.lat:null,
+      lng:position?position.lng:null,
+      zoom:old?.zoom||(position?11:undefined)
+    };
+    if(old&&old.title!==title)delete nextItem.mapLabel;
+    const idx=state.wishlist.findIndex(x=>String(x.id)===String(nextItem.id));
+    if(idx<0)state.wishlist.unshift(nextItem);else state.wishlist[idx]=nextItem;
+    if(vtwTodoHasCoords(nextItem)){
+      atlasSelectedTodoId=nextItem.id;
+      atlasSelected='';
+      atlasLastSheet={type:'todo',todo:nextItem};
+      if(active==='atlas'&&atlasMap){
+        const [tLat,tLng]=atlasMapCoord(nextItem.lat,nextItem.lng);
+        atlasMap.flyTo([tLat,tLng],Math.max(atlasMap.getZoom?.()||0,nextItem.zoom||11),{duration:.6});
+      }
+    }else if(String(atlasSelectedTodoId)===String(nextItem.id)){
+      atlasSelectedTodoId='';
+    }
   }else if(atlasEditor.kind==='trip'){
     const old=atlasEditor.trip;
     const title=field('title'),start=field('start'),end=field('end');
@@ -7621,6 +8012,7 @@ function atlasSaveForm(event){
   }
   persist();
   renderNav();
+  renderWishlist();
   $('atlasDialog').close();
   if(active==='atlas')atlasRenderHome();
   if(active==='trips')atlasRenderTrips();
@@ -7662,9 +8054,10 @@ $('atlasForm').addEventListener('change',async event=>{
 if($('atlasToggleRegions'))$('atlasToggleRegions').addEventListener('change',()=>{
   if(active==='atlas'){atlasRefreshStyleSnapshot();atlasApplyPolygonStyles(true);}
 });
-for(const id of ['atlasTogglePins','atlasToggleRoutes','atlasToggleWish']){
+for(const id of ['atlasTogglePins','atlasToggleRoutes','atlasToggleWish','atlasToggleTodo']){
   const el=$(id);
   if(el)el.addEventListener('change',()=>{
+    if(id==='atlasToggleTodo'&&!el.checked)atlasTodoFocusOnly=false;
     if(active==='atlas'){const data=atlasCombinedFootprints();atlasShowMap('atlasHomeMap','home',data.visitedCities,data);}
   });
 }
@@ -7695,9 +8088,87 @@ document.addEventListener('submit',event=>{
   }
 });
 document.addEventListener('click',event=>{
+  const todoFilterBtn=event.target.closest('[data-atlas-todo-filter]');
+  if(todoFilterBtn){
+    event.stopPropagation();
+    atlasTodoFocusOnly=!atlasTodoFocusOnly;
+    if(atlasTodoFocusOnly){
+      atlasLayerMode='all';
+      document.querySelectorAll('[data-atlas-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.atlasMode==='all')));
+      if($('atlasToggleTodo'))$('atlasToggleTodo').checked=true;
+    }
+    atlasCloseWishSpotlight(false);
+    atlasRenderHome();
+    if(atlasTodoFocusOnly&&atlasMap){
+      const pts=atlasMapTodos();
+      if(pts.length)atlasMap.fitBounds(L.latLngBounds(pts.map(t=>atlasMapCoord(t.lat,t.lng))),{padding:[40,52],maxZoom:7});
+    }else if(!atlasTodoFocusOnly){
+      atlasFit();
+    }
+    return;
+  }
+  const todoShowAllBtn=event.target.closest('[data-todo-show-all-map]');
+  if(todoShowAllBtn){
+    event.stopPropagation();
+    atlasTodoFocusOnly=true;
+    atlasLayerMode='all';
+    document.querySelectorAll('[data-atlas-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.atlasMode==='all')));
+    if($('atlasToggleTodo'))$('atlasToggleTodo').checked=true;
+    if(active!=='atlas')view('atlas');
+    else atlasRenderHome();
+    const pts=atlasMapTodos();
+    if(pts.length&&atlasMap)atlasMap.fitBounds(L.latLngBounds(pts.map(t=>atlasMapCoord(t.lat,t.lng))),{padding:[40,52],maxZoom:7});
+    $('atlasHomeMap')?.scrollIntoView({behavior:'smooth',block:'nearest'});
+    return;
+  }
+  const todoLocateBtn=event.target.closest('[data-todo-locate]');
+  if(todoLocateBtn){
+    event.stopPropagation();
+    const tid=todoLocateBtn.dataset.todoLocate;
+    if(!tid)return;
+    if($('atlasToggleTodo'))$('atlasToggleTodo').checked=true;
+    if(atlasLayerMode==='visited'){
+      atlasLayerMode='all';
+      document.querySelectorAll('[data-atlas-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.atlasMode==='all')));
+    }
+    if(active!=='atlas'){
+      atlasSelectedTodoId=tid;
+      view('atlas');
+    }
+    atlasClickTodoNode(tid);
+    $('atlasHomeMap')?.scrollIntoView({behavior:'smooth',block:'nearest'});
+    return;
+  }
+  const todoToggleBtn=event.target.closest('[data-todo-toggle]');
+  if(todoToggleBtn){
+    event.stopPropagation();
+    const tid=todoToggleBtn.dataset.todoToggle;
+    const item=(state.wishlist||[]).find(x=>String(x.id)===String(tid));
+    if(item){
+      item.done=!item.done;
+      persist();
+      renderWishlist();
+      if(active==='atlas')atlasRenderHome();
+    }
+    return;
+  }
+  const todoEditBtn=event.target.closest('[data-todo-edit]');
+  if(todoEditBtn){
+    event.stopPropagation();
+    const tid=todoEditBtn.dataset.todoEdit;
+    const item=(state.wishlist||[]).find(x=>String(x.id)===String(tid));
+    if(item)atlasOpenTodoEditor(item);
+    return;
+  }
+  if(event.target.closest('[data-todo-new]')){
+    event.stopPropagation();
+    atlasOpenTodoEditor(null);
+    return;
+  }
   const seasonBtn=event.target.closest('[data-season-pick]');
   if(seasonBtn){
     event.stopPropagation();
+    atlasTodoFocusOnly=false;
     const next=seasonBtn.dataset.seasonPick||'all';
     atlasSeasonFilter=(atlasSeasonFilter===next&&next!=='all')?'all':next;
     if(atlasSeasonFilter!=='all'){
@@ -7927,6 +8398,7 @@ document.addEventListener('click',event=>{
   }
   const wtBtn=event.target.closest('[data-wish-theme]');
   if(wtBtn){
+    atlasTodoFocusOnly=false;
     atlasWishTheme=wtBtn.dataset.wishTheme||'all';
     atlasCloseWishSpotlight(false);
     atlasRenderHome();

@@ -264,6 +264,24 @@ function atlasPolarCopy(band, copy, stops, routes, visits, snapshot, {world, pro
   }
   for (const stop of stops) {
     if (!atlasPoints(stop)) continue;
+    if (stop.isTodo) {
+      L.marker(atlasPolarPoint(stop.lat, stop.lng, band, copy), {
+        icon: L.divIcon({
+          className: `atlas-todo-pin ${stop.done ? 'is-done' : ''}`,
+          html: `<span class="todo-gem">${stop.done ? '✓' : '☐'}</span>`,
+          iconSize: [0, 0],
+          iconAnchor: [0, 0]
+        }),
+        zIndexOffset: stop.done ? 2800 : 3400
+      })
+        .bindTooltip(esc(`${stop.done ? '✓ 已完成' : '☐ TODO'} · ${stop.title}`))
+        .on('click', () => {
+          atlasSetPolar(false);
+          atlasClickTodoNode(stop.id);
+        })
+        .addTo(group);
+      continue;
+    }
     const fillColor = stop.isWish ? (atlasGetStoryline(stop.lineId)?.color || '#7A5AF8')
       : stop.visited ? snapshot.cityVis : snapshot.planDot;
     L.circleMarker(atlasPolarPoint(stop.lat, stop.lng, band, copy),
@@ -282,8 +300,9 @@ function atlasRenderPolar(data = atlasCombinedFootprints()) {
   const detail = zoom <= 2 ? 0 : zoom < 5 ? 1 : 2;
   const pins = $('atlasTogglePins').checked, routesOn = $('atlasToggleRoutes').checked;
   const wishes = $('atlasToggleWish').checked;
+  const todosOn = $('atlasToggleTodo') ? $('atlasToggleTodo').checked : true;
   const version = [atlasDataRev, atlasLayerMode, atlasMapOverlay, atlasOverlayFilter, atlasWishTheme,
-    atlasSeasonFilter, $('atlasToggleRegions').checked, pins, routesOn, wishes, detail].join('|');
+    atlasSeasonFilter, $('atlasToggleRegions').checked, pins, routesOn, wishes, todosOn, atlasTodoFocusOnly, detail].join('|');
   if (version !== atlasPolarVersion) {
     for (const group of atlasPolarCopies.values()) group.remove();
     atlasPolarCopies.clear();
@@ -309,13 +328,17 @@ function atlasRenderPolar(data = atlasCombinedFootprints()) {
   if (!cells.length) return;
   if (!atlasPolarContent) {
     const snapshot = atlasStyleSnapshot || atlasRefreshStyleSnapshot(data);
+    const todoStops = (todosOn && (atlasLayerMode === 'all' || atlasTodoFocusOnly))
+      ? atlasMapTodos().map(t => ({...t, isTodo: true}))
+      : [];
     const stops = [
-      ...(pins && snapshot.showVisited ? data.visitedCities : []),
-      ...(pins && snapshot.showPlanned ? data.plannedCities : []),
-      ...(wishes && (atlasLayerMode === 'all' || atlasLayerMode === 'wish') ? data.wishSpots.filter(w =>
-        atlasMatchWishTheme(w, atlasWishTheme) && (typeof atlasMatchSeason !== 'function' || atlasMatchSeason(w, atlasSeasonFilter))) : [])
+      ...(!atlasTodoFocusOnly && pins && snapshot.showVisited ? data.visitedCities : []),
+      ...(!atlasTodoFocusOnly && pins && snapshot.showPlanned ? data.plannedCities : []),
+      ...(!atlasTodoFocusOnly && wishes && (atlasLayerMode === 'all' || atlasLayerMode === 'wish') ? data.wishSpots.filter(w =>
+        atlasMatchWishTheme(w, atlasWishTheme) && (typeof atlasMatchSeason !== 'function' || atlasMatchSeason(w, atlasSeasonFilter))) : []),
+      ...todoStops
     ];
-    const routes = routesOn && snapshot.showPlanned ? atlasPolarRoutes(data) : [];
+    const routes = !atlasTodoFocusOnly && routesOn && snapshot.showPlanned ? atlasPolarRoutes(data) : [];
     const visits = atlasLayerMode === 'visited' ? data.visitedCities.filter(stop => stop.boundary) : [];
     atlasPolarContent = {stops, routes, visits, snapshot};
   }
