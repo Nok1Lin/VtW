@@ -1451,6 +1451,27 @@ const ATLAS_WISHLIST_SEED = [
       { wiki: ['en', 'Tengger_Desert'], backupQuery: 'Tengger Desert Shapotou Zhongwei Ningxia dunes', caption: '宁夏中卫腾格里沙漠——绵延无垠的金色沙海与大漠星空' }
     ]
   },
+  {
+    id: 'wish-tateyama-snowwall',
+    lineId: 'line-nature', lineOrder: 21,
+    name: '富山立山 · 立山黑部雪墙公路（雪之大谷）',
+    country: '日本', region: '富山县中新川郡立山町 · 室堂平（立山黑部阿尔卑斯山脉路线）',
+    lat: 36.5775, lng: 137.5957, zoom: 12,
+    source: 'user', category: 'mega',
+    aesthetics: ['巨大·无机质'],
+    work: '海拔 2,450 米世界级暴雪走廊 · 除雪机在二十米厚积雪中劈出的纯白垂直雪壁公路',
+    bgmScore: null,
+    summary: '每年 4 月中旬开山，在海拔 2,450 米的室堂平穿越高达 15–20 米的垂直纯白雪墙峡谷，日本最具压迫感的无机质冰雪奇观',
+    intro: '横贯日本北阿尔卑斯山脉（飞驒山脉）的「立山黑部阿尔卑斯山脉路线」，因冬季来自日本海的强冷气流撞击三千米级立山连峰，造就了世界罕见的豪雪地带。每年 4 月开山前，除雪车队在厚达十几至二十米的积雪中硬生生劈出一条约 500 米长的双车道雪壁峡谷——「雪之大谷（雪の大谷）」。\n4 月中旬至 6 月下旬开放单侧车道步行（9:30–15:00），高原巴士与行人贴着高达 15–20 米的锋利纯白雪壁穿行，抬头只剩一线深蓝天空，视觉尺度的压迫感极强；全线禁止私家车进入，需换乘登山缆车、高原巴士、隧道电车与空中索道串联「黑部水坝」，且与已收藏的富山「雨晴海岸」（隔海遥望同一片立山雪峰）正好组成绝佳联动路线。',
+    subSpots: [
+      { name: '室堂平 · 雪之大谷（雪の大谷ウォーク）', detail: '36.5775°N, 137.5957°E · 海拔 2,450m；每年约 4 月 15 日—6 月 25 日开放雪墙漫步（9:30–15:00），4 月下旬雪墙最高可达 16–20 米' },
+      { name: '御库里池（みくりが池）& 黑部水坝', detail: '36.5794°N, 137.5964°E · 室堂徒步 15 分钟看雪峰倒映火山湖；东行乘索道直达日本最大拱形水坝「黑部水坝」' }
+    ],
+    photos: [
+      { src: 'https://upload.wikimedia.org/wikipedia/commons/2/2a/%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92%E7%AB%8B%E5%B1%B1_%E9%9B%AA%E3%81%AE%E5%A4%A7%E8%B0%B7.jpg', backupQuery: 'Tateyama Kurobe Yuki-no-Otani snow wall Murodo', caption: '立山黑部阿尔卑斯路线 · 室堂「雪之大谷」——高达近二十米的纯白雪墙公路' },
+      { src: 'https://upload.wikimedia.org/wikipedia/commons/8/89/20090503yukinoohtani02.JPG', backupQuery: 'Yuki-no-Otani Tateyama snow wall bus', caption: '高原巴士穿行于立山雪壁峡谷之间，直观呈现惊人的雪墙尺度' }
+    ]
+  },
 
   // ==================== Line 09 ·【大地色谱与万亿生灵】(5) ====================
   {
@@ -2562,6 +2583,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-yunnan-yulong-hutiaoxia': { lineId: 'line-nature' },
     'wish-yunnan-meili':       { lineId: 'line-nature' },
     'wish-ningxia-tengger':    { lineId: 'line-nature' },
+    'wish-tateyama-snowwall':  { lineId: 'line-nature' },
 
     // 6. 🔥 生灵祭典线 (line-bloom)
     'wish-hitachi-nemophila':  { lineId: 'line-bloom', extraLines: ['line-acg'], workKey: '葬送的芙莉莲', anitabiId: 400602 },
@@ -2677,6 +2699,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-yunnan-yulong-hutiaoxia':'玉龙雪山·虎跳峡',
     'wish-yunnan-meili':           '梅里雪山',
     'wish-ningxia-tengger':        '腾格里沙漠',
+    'wish-tateyama-snowwall':      '立山雪墙公路',
     'wish-hitachi-nemophila':      '常陆粉蝶花海',
     'wish-provence-lavender':      '瓦朗索勒薰衣草',
     'wish-mexico-butterflies':     '帝王蝶蝴蝶谷',
