@@ -18,6 +18,7 @@ const ATLAS_SPOT_SEASONS = {
   'wish-bolivia-uyuni': { seasons: ['winter'], bestMonths: [1, 2, 3], badge: '❄️ 1–3月雨季 · 无边天空之镜积水期' },
   'wish-uk-uphellyaa': { seasons: ['winter'], bestMonths: [1], badge: '❄️ 1月末周二 · 极夜焚烧维京战船火祭' },
   'wish-jp-shirakawago': { seasons: ['winter', 'autumn'], bestMonths: [1, 2, 11], badge: '❄️ 1–2月 · 合掌村厚雪童话点灯' },
+  'wish-shirakawago': { seasons: ['winter', 'autumn'], bestMonths: [1, 2, 11], badge: '❄️ 1–2月 · 合掌村厚雪童话点灯' },
   'wish-jp-hakodate': { seasons: ['winter', 'spring'], bestMonths: [12, 1, 2, 5], badge: '❄️ 冬夜百万夜景 · 🌸 5月初五棱郭樱花' },
   'wish-jp-otaru': { seasons: ['winter'], bestMonths: [2], badge: '❄️ 2月 · 小樽雪灯之路与硝子烛光' },
   'wish-jp-ashina-aizu': { seasons: ['winter', 'autumn'], bestMonths: [1, 2, 10, 11], badge: '❄️ 苇名国残雪天守 · 🍁 深秋红叶苇原' },

@@ -1636,6 +1636,7 @@ body[data-theme="fjord"] .atlas-map-shell:not(.is-night-bm):not(.is-street-zoom)
         <option value="骑乘观赛">骑乘观赛</option>
         <option value="手艺学徒">手艺学徒</option>
         <option value="旅行体验">旅行体验</option>
+        <option value="生活目标">生活目标</option>
       </select>
       <input class="inline-in" style="flex:1;min-width:180px" id="newWishTitle" placeholder="新增想做的事…">
       <input class="inline-in" style="flex:1;min-width:180px" id="newWishQuote" placeholder="地点（选填，填城市/国家自动上地图）">
@@ -2647,7 +2648,8 @@ const OBSIDIAN_WISHLIST_SEED=[
   {id:'w-6',cat:'冬季赏雪',title:'河南老君山雪景',mapLabel:'老君山雪景',quote:'“4. 河南老君山”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'河南洛阳 · 老君山',country:'中国',lat:33.7206,lng:111.6436,zoom:11,done:false},
   {id:'w-7',cat:'冬季远行',title:'UK 英国冬季旅行',mapLabel:'UK 冬季旅行',quote:'“1. uk旅行……我的旅游需要一个故事，还是去uk吧？”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'英国 · UK',country:'英国',lat:51.5074,lng:-0.1278,zoom:6,done:false},
   {id:'w-8',cat:'冬季远行',title:'北海道冬季旅行',mapLabel:'北海道冬季旅行',quote:'“我想要狂风暴雪 想要一览众山小……或者北海道也不错”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'日本 · 北海道',country:'日本',lat:43.0618,lng:141.3545,zoom:7,done:false},
-  {id:'w-9',cat:'手艺学徒',title:'上海居酒屋烧鸟店 学徒学习手艺',mapLabel:'烧鸟店学徒',quote:'“上海居酒屋烧鸟店 学徒学习手艺”',source:'2026-11-28 TODO 更新',place:'中国 · 上海',country:'中国',lat:31.2240,lng:121.4600,zoom:12,done:false}
+  {id:'w-9',cat:'手艺学徒',title:'上海居酒屋烧鸟店 学徒学习手艺',mapLabel:'烧鸟店学徒',quote:'“上海居酒屋烧鸟店 学徒学习手艺”',source:'2026-11-28 TODO 更新',place:'中国 · 上海',country:'中国',lat:31.2240,lng:121.4600,zoom:12,done:false},
+  {id:'w-10',cat:'生活目标',title:'遛狗',quote:'',source:'2026-12-09 TODO 更新',place:'',done:false}
 ];
 function vtwTodoHasCoords(todo){
   if(!todo)return false;
@@ -2746,6 +2748,7 @@ function vtwSyncWishlistUpdates(targetState=state){
     targetState.wishlistSeeded_20261124_v2=true;
     targetState.yakitoriTodo20261128=true;
     targetState.todoMapCoords20261129=true;
+    targetState.walkDogTodo20261209=true;
     changed=true;
   }
   if(!targetState.yakitoriTodo20261128){
@@ -2753,6 +2756,13 @@ function vtwSyncWishlistUpdates(targetState=state){
     const exists=targetState.wishlist.some(x=>x.id==='w-9'||String(x.title||'').trim()==='上海居酒屋烧鸟店 学徒学习手艺');
     if(item&&!exists)targetState.wishlist.push({...item});
     targetState.yakitoriTodo20261128=true;
+    changed=true;
+  }
+  if(!targetState.walkDogTodo20261209){
+    const item=OBSIDIAN_WISHLIST_SEED.find(x=>x.id==='w-10');
+    const exists=targetState.wishlist.some(x=>x.id==='w-10'||String(x.title||'').trim()==='遛狗');
+    if(item&&!exists)targetState.wishlist.push({...item});
+    targetState.walkDogTodo20261209=true;
     changed=true;
   }
   if(!targetState.todoMapCoords20261129){

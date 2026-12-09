@@ -844,6 +844,26 @@ const ATLAS_WISHLIST_SEED = [
       { wiki: ['en', 'War_Memorial_of_Korea'], backupQuery: 'War Memorial of Korea Seoul building aircraft', caption: '首尔龙山韩国战争纪念馆——冷峻巨构纪念建筑与室外实机兵器广场' }
     ]
   },
+  {
+    id: 'wish-berlin-jewish-museum',
+    lineId: 'line-brutalist', lineOrder: 12,
+    name: '柏林 · 犹太人博物馆（Jüdisches Museum Berlin）',
+    country: '德国', region: '柏林克罗伊茨贝格区（Lindenstraße 9–14）',
+    lat: 52.5014, lng: 13.3955, zoom: 15,
+    source: 'user', category: 'mega',
+    aesthetics: ['巨大·无机质'],
+    work: '丹尼尔·里伯斯金解构主义银锌闪电巨构 · 24米素混凝土「大屠杀之塔」与万人铁脸《落叶》深渊',
+    bgmScore: null,
+    summary: '覆盖冷峻钛锌板、被窄窗裂缝撕裂的锯齿状闪电建筑，内藏24米高无窗素混凝土「大屠杀之塔」与万张铁面孔铺地的记忆虚空',
+    intro: '由解构主义建筑大师丹尼尔·里伯斯金（Daniel Libeskind）设计、2001 年向公众开放的柏林犹太人博物馆，是当代极具震撼力的空间叙事巨构：整座新馆没有传统正门，必须从巴洛克旧馆地下步入三条交错延伸的倾斜灰白地下轴线——「延续之轴」「流亡之轴」与「大屠杀之轴」。\n「大屠杀之轴」尽头是一座高达 24 米、无暖气无灯光的锐角素混凝土盲塔（Holocaust Tower），仅靠高空一道极窄斜缝透入微光，铁门合拢瞬间外界城市喧嚣骤然隔绝；「记忆虚空（Memory Void）」地面则铺满以色列艺术家梅纳舍·卡迪什曼的装置《落叶（Shalekhet）》——上万张粗砺铁板人脸，踩踏走过时金属碰撞的冷冽回声令人久久难忘；馆外「流亡花园」49 根倾斜 12° 的素混凝土方柱更以失衡空间直观传递流离体感。',
+    subSpots: [
+      { name: '大屠杀之塔（Holocaust Tower）& 记忆虚空《落叶》铁面孔厅', detail: '52.5014°N, 13.3955°E · 地铁 U1/U3/U6 Hallesches Tor 或 U6 Kochstraße 站步行约 8 分钟，常设展免费参观（建议官网预约入场时段）' },
+      { name: '流亡花园（Garden of Exile · 49根倾斜混凝土柱阵）', detail: '52.5013°N, 13.3950°E · 地面与方柱同步倾斜营造失重眩晕感，外部可仰望钛锌板斜切裂隙立面' }
+    ],
+    photos: [
+      { wiki: ['en', 'Jewish_Museum_Berlin'], backupQuery: 'Jewish Museum Berlin Daniel Libeskind zinc facade', caption: '德国柏林犹太人博物馆——丹尼尔·里伯斯金设计的解构主义钛锌板闪电立面与虚空建筑' }
+    ]
+  },
 
   // ==================== Line 07 ·【黄沙与孤岛掩埋的诸神】(7) ====================
   {
@@ -2540,6 +2560,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-bigsight-madoka':    { lineId: 'line-brutalist', extraLines: ['line-acg'], workKey: '魔法少女小圆', anitabiId: 9717 },
     'wish-saitama-gcans':      { lineId: 'line-brutalist', extraLines: ['line-acg'], workKey: 'G弦上的魔王' },
     'wish-korea-dmz':          { lineId: 'line-brutalist', extraLines: ['line-ruins'] },
+    'wish-berlin-jewish-museum': { lineId: 'line-brutalist' },
 
     // 4. 🏛️ 神代线 (line-ruins)
     'wish-parthenon':          { lineId: 'line-ruins' },
@@ -2668,6 +2689,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-muralla-roja':           '西班牙红墙',
     'wish-saitama-gcans':          '埼玉地下神殿',
     'wish-korea-dmz':              'DMZ非军事区',
+    'wish-berlin-jewish-museum':   '柏林犹太人博物馆',
     'wish-uruk':                   '乌鲁克遗址',
     'wish-giza-pyramids':          '吉萨金字塔',
     'wish-petra':                  '佩特拉古城',
