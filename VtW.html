@@ -1692,9 +1692,10 @@ const seedGear=[
 ['鞋履与背负','xultra5','Salomon X Ultra 5 Mid GTX（~439g，Wide宽楦待试）',null,'personal','轻量候选待定（待试穿与核价；配雪套铝箔垫）','unknown',0],
 ['鞋履与背负','raptor3','La Sportiva Ultra Raptor 3（Mid GTX / 标准版待定）',null,'personal','轻量候选待定（欧版偏窄，待试穿与核价）','unknown',0],
 ['鞋履与背负','challenger8','HOKA Challenger 8 公路越野两栖跑鞋',null,'personal','夏季铺装路旅游+轻越野待定（价格与试穿待核）','unknown',0],
-['鞋履与背负','socks','75%美利奴羊毛袜 ×2双',152,'personal','待购','quoted',1],
+['鞋履与背负','socks','75%美利奴羊毛袜 ×2双（¥72/双）',144,'personal','双12待下单','quoted',1],
 ['鞋履与背负','gaiter','途伴 1000D 雪套',42.8,'personal','按需','quoted',0],
-['鞋履与背负','slippers','GOPEAK 营地拖鞋',27.79,'personal','可延后','quoted',0],
+['鞋履与背负','slippers','EVA 三带可调折叠拖鞋 · 米色 43-44（脚长 26.1cm）',14.45,'personal','双12待下单（鞋内长 27–27.5cm 待核）','quoted',1],
+['鞋履与背负','gopeak','GOPEAK 网面折叠拖鞋（包脚，露营备选）',27.79,'personal','露营包脚备选，不勾选','quoted',0],
 ['鞋履与背负','poles','晴雪 Pro 登山杖 ×2（¥69/根）',138,'personal','待购','quoted',0],
 ['鞋履与背负','traction','冬季徒步防滑装备',null,'personal','按地形选','unknown',0],
 ['手部与眼部','awka','AWKA 金标 P 棉保暖手套',126.35,'personal','待验证防水性能','quoted',1],
@@ -1710,6 +1711,9 @@ const seedGear=[
 ['安全与杂项','repair','维修 Kit',null,'personal','待购','unknown',0],
 ['安全与杂项','rain','三峰出雨衣',null,'personal','长期徒步','unknown',0],
 ['安全与杂项','power','20,000mAh 充电宝',null,'personal','待选','unknown',0],
+['安全与杂项','toiletry','洗漱收纳包 · 挂式网眼 4 层 · 藏青',17.33,'personal','双12待下单（净重待核）','quoted',1],
+['安全与杂项','lock','钢缆密码锁 · 3mm 钢丝 105mm 环长 · 三位密码（非海关锁）',6.07,'personal','双12待下单','quoted',1],
+['安全与杂项','earplugs','耳塞 · 3M 1100 一盒 + 蜡制一副',60,'personal','双12待下单','approx',1],
 ['露营模块（¥2000占位）','tent','轻量三季帐 · 1P/2P待选',500,'personal','预算占位，非报价','placeholder',0],
 ['露营模块（¥2000占位）','sleep','三季睡袋',750,'personal','按Comfort舒适温标选','placeholder',0],
 ['露营模块（¥2000占位）','inflatable','保暖充气睡垫',250,'personal','R值待核','placeholder',0],
@@ -1886,6 +1890,39 @@ function vtwSyncGearUpdates(targetState=state){
    }
   }
   targetState.lightShoes20261128=true;
+  changed=true;
+ }
+ if(!targetState.dual12Gear20261210){
+  const sock=targetState.gear.find(x=>x&&x.id==='socks');
+  if(sock){
+   if(sock.price===null||sock.price===undefined||Math.round(Number(sock.price))===152)sock.price=144;
+   if(!sock.name||!String(sock.name).includes('¥72'))sock.name='75%美利奴羊毛袜 ×2双（¥72/双）';
+   if(!sock.status||sock.status==='待购')sock.status='双12待下单';
+  }
+  const sl=targetState.gear.find(x=>x&&x.id==='slippers');
+  if(sl){
+   const stillSeed=!sl.name||sl.name==='GOPEAK 营地拖鞋'||Math.round(Number(sl.price))===28;
+   if(stillSeed){
+    sl.name='EVA 三带可调折叠拖鞋 · 米色 43-44（脚长 26.1cm）';
+    sl.price=14.45;
+    sl.selected=true;
+    sl.status='双12待下单（鞋内长 27–27.5cm 待核）';
+   }
+  }
+  if(!targetState.gear.some(x=>x&&x.id==='gopeak')){
+   const s=seedGear.find(x=>x.id==='gopeak');
+   if(s){
+    const i=targetState.gear.findIndex(x=>x&&x.id==='slippers');
+    targetState.gear.splice(i>=0?i+1:targetState.gear.length,0,JSON.parse(JSON.stringify(s)));
+   }
+  }
+  for(const aid of ['toiletry','lock','earplugs']){
+   if(!targetState.gear.some(x=>x&&x.id===aid)){
+    const s=seedGear.find(x=>x.id===aid);
+    if(s)targetState.gear.push(JSON.parse(JSON.stringify(s)));
+   }
+  }
+  targetState.dual12Gear20261210=true;
   changed=true;
  }
  if(changed&&targetState===state){
@@ -2613,11 +2650,11 @@ $('exportGeojson').onclick=()=>{const pinGeo=state.pins.map((p,i)=>({type:'Featu
 
 function renderBudget(){$('budgetMetrics').innerHTML=metric('旅行日数',state.days||'待定','可在路线页调整')+metric('基础旅行费',money(travelBase()),'不含预备金')+metric('旅行含预备金',money(travelTotal()),state.reserve+'% 预备金')+metric('旅行＋个人装备',money(travelTotal()+gearSum('personal')),'已勾选装备范围');$('budgetRows').innerHTML=state.budget.map((x,i)=>`<div class="list-row"><div style="flex:1"><div class="label-main">${esc(x.name)}</div><div class="desc">${x.mode==='daily'?'每日费用 × '+state.days+' 天':'固定一次性费用'}</div></div><div class="right"><select class="mini-in" style="width:100px" data-budget-mode="${i}"><option value="fixed" ${x.mode==='fixed'?'selected':''}>固定</option><option value="daily" ${x.mode==='daily'?'selected':''}>每日</option></select><input class="mini-in" type="number" min="0" step="1" data-budget-price="${i}" value="${x.price}" style="width:115px"><strong style="min-width:112px;text-align:right">${money(x.mode==='daily'?x.price*state.days:x.price)}</strong></div></div>`).join('');$('reservePct').value=state.reserve;$('budgetSummary').innerHTML=`<div class="list-row"><div>旅行预算（含预备金）</div><strong>${money(travelTotal())}</strong></div><div class="list-row"><div>个人装备（按勾选）</div><strong>${money(gearSum('personal'))}</strong></div><div class="list-row"><div>家庭赞助装备</div><strong>${money(gearSum('family'))}</strong></div><div class="rowline"></div><div class="list-row"><strong>个人需要预留</strong><strong class="kpi">${money(travelTotal()+gearSum('personal'))}</strong></div>`}
 const gearSystems=[
- {name:'背负系统',icon:'▣',color:'#8bc78e',ids:['drybags']},
- {name:'睡眠系统',icon:'☾',color:'#8bc7e8',ids:['tent','sleep','inflatable','foam','misc']},
- {name:'服饰系统',icon:'♧',color:'#efc18a',ids:['hardshell','trek100','newdown','eagle','utou1','utowool','utounder','mh100p','softpants','softjacket','moab3','mt53','xultra5','raptor3','challenger8','socks','gaiter','slippers','awka','spareglove','ansell','hat']},
+ {name:'背负系统',icon:'▣',color:'#8bc78e',ids:['drybags','toiletry']},
+ {name:'睡眠系统',icon:'☾',color:'#8bc7e8',ids:['tent','sleep','inflatable','foam','misc','earplugs']},
+ {name:'服饰系统',icon:'♧',color:'#efc18a',ids:['hardshell','trek100','newdown','eagle','utou1','utowool','utounder','mh100p','softpants','softjacket','moab3','mt53','xultra5','raptor3','challenger8','socks','gaiter','slippers','gopeak','awka','spareglove','ansell','hat']},
  {name:'饮食系统',icon:'◉',color:'#64c9c5',ids:['thermos','stove','pot','gas','filter','bottles']},
- {name:'安全装备',icon:'✚',color:'#ef9a98',ids:['poles','traction','eyes','lip','firstaid','blanket','repair','rain']},
+ {name:'安全装备',icon:'✚',color:'#ef9a98',ids:['poles','traction','eyes','lip','firstaid','blanket','repair','rain','lock']},
  {name:'电子设备',icon:'ϟ',color:'#aaa3e6',ids:['headlamp','power']}
 ];
 function gearSystemItems(sys){return state.gear.filter(x=>sys.ids.includes(x.id)||(!gearSystems.some(g=>g.ids.includes(x.id))&&sys===gearSystems[4]))}
