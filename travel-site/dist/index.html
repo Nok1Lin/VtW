@@ -1692,9 +1692,9 @@ const seedGear=[
 ['鞋履与背负','xultra5','Salomon X Ultra 5 Mid GTX（~439g，Wide宽楦待试）',null,'personal','轻量候选待定（待试穿与核价；配雪套铝箔垫）','unknown',0],
 ['鞋履与背负','raptor3','La Sportiva Ultra Raptor 3（Mid GTX / 标准版待定）',null,'personal','轻量候选待定（欧版偏窄，待试穿与核价）','unknown',0],
 ['鞋履与背负','challenger8','HOKA Challenger 8 公路越野两栖跑鞋',null,'personal','夏季铺装路旅游+轻越野待定（价格与试穿待核）','unknown',0],
-['鞋履与背负','socks','75%美利奴羊毛袜 ×2双（¥72/双）',144,'personal','双12待下单','quoted',1],
+['鞋履与背负','socks','75%美利奴羊毛袜 ×2双（¥72/双）',144,'personal','双12跳过，延后待购','quoted',0],
 ['鞋履与背负','gaiter','途伴 1000D 雪套',42.8,'personal','按需','quoted',0],
-['鞋履与背负','slippers','EVA 三带可调折叠拖鞋 · 米色 43-44（脚长 26.1cm）',14.45,'personal','双12待下单（鞋内长 27–27.5cm 待核）','quoted',1],
+['鞋履与背负','slippers','EVA 三带可调折叠拖鞋 · 米色 43-44（脚长 26.1cm）',11.64,'personal','已下单（12/10 淘宝实付）','quoted',1],
 ['鞋履与背负','gopeak','GOPEAK 网面折叠拖鞋（包脚，露营备选）',27.79,'personal','露营包脚备选，不勾选','quoted',0],
 ['鞋履与背负','poles','晴雪 Pro 登山杖 ×2（¥69/根）',138,'personal','待购','quoted',0],
 ['鞋履与背负','traction','冬季徒步防滑装备',null,'personal','按地形选','unknown',0],
@@ -1703,7 +1703,7 @@ const seedGear=[
 ['手部与眼部','ansell','Ansell HyFlex 11-840',22,'personal','可延后备选','approx',0],
 ['手部与眼部','hat','BLACKICE 黑色单层羊毛冷帽',78.9,'personal','待购','quoted',1],
 ['手部与眼部','eyes','KL06-05 透灰框＋1.60变蓝近视镜片',328,'personal','已选款待购；核实UV/CAT','quoted',1],
-['手部与眼部','lip','dm Sundance SPF50 润唇膏',27.8,'personal','待购','quoted',1],
+['手部与眼部','lip','dm Sundance SPF50 润唇膏',21.08,'personal','已下单（12/10 淘宝实付）','quoted',1],
 ['安全与杂项','headlamp','Nitecore HA25 UHE 头灯',153,'personal','优先待购','quoted',1],
 ['安全与杂项','firstaid','犀牛救援轻量急救包',130,'personal','待确认','quoted',1],
 ['安全与杂项','thermos','1L 保温水壶',null,'personal','待选','unknown',0],
@@ -1711,9 +1711,9 @@ const seedGear=[
 ['安全与杂项','repair','维修 Kit',null,'personal','待购','unknown',0],
 ['安全与杂项','rain','三峰出雨衣',null,'personal','长期徒步','unknown',0],
 ['安全与杂项','power','20,000mAh 充电宝',null,'personal','待选','unknown',0],
-['安全与杂项','toiletry','洗漱收纳包 · 挂式网眼 4 层 · 藏青',17.33,'personal','双12待下单（净重待核）','quoted',1],
-['安全与杂项','lock','钢缆密码锁 · 3mm 钢丝 105mm 环长 · 三位密码（非海关锁）',6.07,'personal','双12待下单','quoted',1],
-['安全与杂项','earplugs','耳塞 · 3M 1100 一盒 + 蜡制一副',60,'personal','双12待下单','approx',1],
+['安全与杂项','toiletry','洗漱收纳包 · 挂式网眼 4 层 · 藏青',15.18,'personal','已下单（12/10 淘宝实付，净重待核）','quoted',1],
+['安全与杂项','lock','钢缆密码锁 · 3mm 钢丝 105mm 环长 · 三位密码（商品标 TSA 海关锁）',6.07,'personal','已下单（12/10 淘宝实付）','quoted',1],
+['安全与杂项','earplugs','耳塞 · OHROPAX 睡眠降噪耳塞',23.53,'personal','已下单（12/10 淘宝实付）','quoted',1],
 ['露营模块（¥2000占位）','tent','轻量三季帐 · 1P/2P待选',500,'personal','预算占位，非报价','placeholder',0],
 ['露营模块（¥2000占位）','sleep','三季睡袋',750,'personal','按Comfort舒适温标选','placeholder',0],
 ['露营模块（¥2000占位）','inflatable','保暖充气睡垫',250,'personal','R值待核','placeholder',0],
@@ -1923,6 +1923,38 @@ function vtwSyncGearUpdates(targetState=state){
    }
   }
   targetState.dual12Gear20261210=true;
+  changed=true;
+ }
+ if(!targetState.earplugsPrice20261210){
+  const ep=targetState.gear.find(x=>x&&x.id==='earplugs');
+  if(ep&&(ep.price===null||ep.price===undefined||(Math.round(Number(ep.price))===60&&ep.type==='approx'))){
+   ep.price=20;
+   if(!ep.type||ep.type==='approx')ep.type='quoted';
+  }
+  targetState.earplugsPrice20261210=true;
+  changed=true;
+ }
+ if(!targetState.socksSkip20261210){
+  const sock=targetState.gear.find(x=>x&&x.id==='socks');
+  if(sock&&(!sock.status||sock.status==='双12待下单'||sock.status==='待购')){
+   sock.selected=false;
+   sock.status='双12跳过，延后待购';
+  }
+  targetState.socksSkip20261210=true;
+  changed=true;
+ }
+ if(!targetState.dual12Ordered20261210){
+  const sl=targetState.gear.find(x=>x&&x.id==='slippers');
+  if(sl&&(!sl.status||sl.status.startsWith('双12待下单'))){sl.price=11.64;sl.status='已下单（12/10 淘宝实付）';sl.selected=true;}
+  const tl=targetState.gear.find(x=>x&&x.id==='toiletry');
+  if(tl&&(!tl.status||tl.status.startsWith('双12待下单'))){tl.price=15.18;tl.status='已下单（12/10 淘宝实付，净重待核）';tl.selected=true;}
+  const lk=targetState.gear.find(x=>x&&x.id==='lock');
+  if(lk&&(!lk.status||lk.status==='双12待下单')){lk.name='钢缆密码锁 · 3mm 钢丝 105mm 环长 · 三位密码（商品标 TSA 海关锁）';lk.price=6.07;lk.status='已下单（12/10 淘宝实付）';lk.selected=true;}
+  const ep=targetState.gear.find(x=>x&&x.id==='earplugs');
+  if(ep&&(!ep.status||ep.status==='双12待下单')){ep.name='耳塞 · OHROPAX 睡眠降噪耳塞';ep.price=23.53;ep.type='quoted';ep.status='已下单（12/10 淘宝实付）';ep.selected=true;}
+  const lp=targetState.gear.find(x=>x&&x.id==='lip');
+  if(lp&&(!lp.status||lp.status==='待购')){lp.price=21.08;lp.status='已下单（12/10 淘宝实付）';lp.selected=true;}
+  targetState.dual12Ordered20261210=true;
   changed=true;
  }
  if(changed&&targetState===state){
@@ -2687,7 +2719,8 @@ const OBSIDIAN_WISHLIST_SEED=[
   {id:'w-8',cat:'冬季远行',title:'北海道冬季旅行',mapLabel:'北海道冬季旅行',quote:'“我想要狂风暴雪 想要一览众山小……或者北海道也不错”',source:'Diary/2026-11-12 寒假旅行选址与滑雪片.md',place:'日本 · 北海道',country:'日本',lat:43.0618,lng:141.3545,zoom:7,done:false},
   {id:'w-9',cat:'手艺学徒',title:'上海居酒屋烧鸟店 学徒学习手艺',mapLabel:'烧鸟店学徒',quote:'“上海居酒屋烧鸟店 学徒学习手艺”',source:'2026-11-28 TODO 更新',place:'中国 · 上海',country:'中国',lat:31.2240,lng:121.4600,zoom:12,done:false},
   {id:'w-10',cat:'生活目标',title:'遛狗',quote:'',source:'2026-12-09 TODO 更新',place:'',done:false},
-  {id:'w-11',cat:'旅行体验',title:'worldpackers.com（义工换宿旅居）',quote:'https://www.worldpackers.com',source:'2026-12-10 TODO 更新',place:'',done:false}
+  {id:'w-11',cat:'旅行体验',title:'worldpackers.com（义工换宿旅居）',quote:'https://www.worldpackers.com',source:'2026-12-10 TODO 更新',place:'',done:false},
+  {id:'w-12',cat:'旅行体验',title:'拥有 Subaru BRZ 痛车',quote:'',source:'2026-12-10 TODO 更新',place:'',done:false}
 ];
 function vtwTodoHasCoords(todo){
   if(!todo)return false;
@@ -2809,6 +2842,24 @@ function vtwSyncWishlistUpdates(targetState=state){
     const exists=targetState.wishlist.some(x=>x.id==='w-11'||String(x.title||'').toLowerCase().includes('worldpackers.com'));
     if(item&&!exists)targetState.wishlist.push({...item});
     targetState.worldpackersTodo20261210=true;
+    changed=true;
+  }
+  if(!targetState.brzItashaTodo20261210){
+    const item=OBSIDIAN_WISHLIST_SEED.find(x=>x.id==='w-12');
+    const exists=targetState.wishlist.some(x=>x.id==='w-12'||String(x.title||'').trim()==='去看 Subaru BRZ 痛车'||String(x.title||'').trim()==='拥有 Subaru BRZ 痛车');
+    if(item&&!exists)targetState.wishlist.push({...item});
+    targetState.brzItashaTodo20261210=true;
+    changed=true;
+  }
+  const brzTodo=targetState.wishlist.find(x=>x.id==='w-12'||String(x.title||'').trim()==='去看 Subaru BRZ 痛车');
+  if(brzTodo&&!targetState.brzItashaTitleFix20261210){
+    if(String(brzTodo.title||'').trim()==='去看 Subaru BRZ 痛车')brzTodo.title='拥有 Subaru BRZ 痛车';
+    targetState.brzItashaTitleFix20261210=true;
+    changed=true;
+  }
+  if(!targetState.hamanaUnagiMovedToWishlist20261210){
+    targetState.wishlist=targetState.wishlist.filter(x=>x.id!=='w-13'&&String(x.title||'').trim()!=='吃滨名湖鳗鱼饭');
+    targetState.hamanaUnagiMovedToWishlist20261210=true;
     changed=true;
   }
   if(!targetState.todoMapCoords20261129){
@@ -4194,7 +4245,8 @@ const ATLAS_WISH_CAT_META={
   ruins:{label:'🏛️ 消逝文明·诸神遗迹',color:'#C68A1E'},
   mega:{label:'🗿 巨大·无机质',color:'#237FA3'},
   fantasy:{label:'⚔️ 西幻·剑与魔法',color:'#C84669'},
-  festival:{label:'🔥 人文祭典',color:'#D95B2B'}
+  festival:{label:'🔥 人文祭典',color:'#D95B2B'},
+  food:{label:'🍜 美食体验',color:'#D95B2B'}
 };
 function atlasGetStorylines(){
   return (typeof ATLAS_STORYLINES!=='undefined'&&Array.isArray(ATLAS_STORYLINES))?ATLAS_STORYLINES:[];
@@ -7358,6 +7410,7 @@ function atlasOpenWishEditor(existingSpot=null){
       <option value="mega" ${s.category==='mega'?'selected':''}>🗿 巨大·无机质</option>
       <option value="fantasy" ${s.category==='fantasy'?'selected':''}>⚔️ 西幻·剑与魔法</option>
       <option value="festival" ${s.category==='festival'?'selected':''}>🔥 人文祭典</option>
+      <option value="food" ${s.category==='food'?'selected':''}>🍜 美食体验</option>
     </select></label>
     ${atlasField('关联作品或意象','work',s.work,'text','placeholder="例如：《进击的巨人》/ 巨大·无机质"')}
     ${atlasField('区域细分','region',s.region,'text','placeholder="例如：岐阜县大野郡 / 巴伐利亚"')}

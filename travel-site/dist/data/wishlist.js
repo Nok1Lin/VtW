@@ -2247,6 +2247,23 @@ const ATLAS_WISHLIST_SEED = [
     ]
   },
   {
+    id: 'wish-hamanako-unagi',
+    lineId: 'line-nature', lineOrder: 8.65,
+    name: '滨名湖鳗鱼饭',
+    country: '日本', region: '静冈县滨松市 · 滨名湖周边（餐厅待选）',
+    lat: 34.6967, lng: 137.5965, zoom: 13,
+    source: 'user', category: 'food',
+    aesthetics: ['美食体验', '2027顺路可去'],
+    summary: '到滨名湖周边品尝当地鳗鱼饭；具体餐厅待选。',
+    intro: '滨名湖是日本知名鳗鱼产地之一。规划到辨天岛与渚园时，顺路找一家当地鳗鱼饭店品尝；餐厅尚未指定。',
+    subSpots: [
+      { name: '滨名湖鳗鱼饭（餐厅待选）', detail: '34.6967°N, 137.5965°E · 辨天岛周边；出行前再选具体店铺' }
+    ],
+    photos: [
+      { wiki: ['ja', '浜名湖'], backupQuery: 'Lake Hamana unagi eel rice Hamamatsu', caption: '静冈滨名湖与当地鳗鱼饭' }
+    ]
+  },
+  {
     id: 'wish-yurucamp-kimikura',
     lineId: 'line-acg-jp', lineOrder: 8.7,
     name: '静冈挂川 · 日本茶きみくら 本店（摇曳露营 S2 EP2 焙茶店）',
