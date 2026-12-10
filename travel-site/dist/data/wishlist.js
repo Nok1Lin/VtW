@@ -864,6 +864,46 @@ const ATLAS_WISHLIST_SEED = [
       { wiki: ['en', 'Jewish_Museum_Berlin'], backupQuery: 'Jewish Museum Berlin Daniel Libeskind zinc facade', caption: '德国柏林犹太人博物馆——丹尼尔·里伯斯金设计的解构主义钛锌板闪电立面与虚空建筑' }
     ]
   },
+  {
+    id: 'wish-sydney-circular-quay',
+    lineId: 'line-brutalist', lineOrder: 13,
+    extraLines: ['line-nature'],
+    name: '悉尼 · 环形码头站（Circular Quay Station）',
+    country: '澳大利亚', region: '新南威尔士州悉尼市中心 · 悉尼港湾（衔接歌剧院 & 海港大桥）',
+    lat: -33.8614, lng: 151.2110, zoom: 15,
+    source: 'user', category: 'mega',
+    aesthetics: ['巨大·无机质'],
+    work: '横架悉尼港湾的高架混凝土火车站与渡轮总枢纽 · 一站框住悉尼歌剧院与海港大桥',
+    bgmScore: null,
+    summary: '站台两端直接面向碧蓝悉尼港，左望悉尼海港大桥钢铁巨拱、右眺悉尼歌剧院白帆的高架车站地标',
+    intro: '建于 1956 年的悉尼「环形码头站（Circular Quay Station）」将高架铁路直接架设在渡轮码头群上方，下层是通往曼利、塔龙加动物园与帕拉马塔的渡轮泊位，上层露台与站台走廊更是全悉尼视角最经典的城市巨构取景框——站在高架站台东端或 Cahill Walk 天桥上，左手是横跨海湾的悉尼海港大桥庞大钢桁架，右手便是伸入海面的悉尼歌剧院贝壳穹顶。',
+    subSpots: [
+      { name: 'Circular Quay 高架站台 & Cahill Expressway 观景步道', detail: '33.8614°S, 151.2110°E · 乘城市环线列车 T2/T3/T8 直达站台即可眺望海港双地标' }
+    ],
+    photos: [
+      { wiki: ['en', 'Circular_Quay_railway_station'], backupQuery: 'Circular Quay Station Sydney Harbour Bridge', caption: '澳大利亚悉尼环形码头站——高架铁路站台直面悉尼港、歌剧院与海港大桥' }
+    ]
+  },
+  {
+    id: 'wish-hk-victoria-harbour',
+    lineId: 'line-brutalist', lineOrder: 14,
+    extraLines: ['line-nature'],
+    name: '香港 · 维多利亚港（天星小轮 & 太平山顶夜景）',
+    country: '中国', region: '香港特别行政区 · 尖沙咀海滨—中环海港',
+    lat: 22.2900, lng: 114.1700, zoom: 13,
+    source: 'user', category: 'mega',
+    aesthetics: ['巨大·无机质'],
+    work: '超高密度摩天楼森林与天然深水良港交织的东方之珠天际线',
+    bgmScore: null,
+    summary: '乘百年绿色天星小轮横渡维港，在尖沙咀海滨长廊或太平山卢吉道俯瞰港岛密集群楼与霓虹倒影',
+    intro: '横亘九龙半岛与香港岛之间的维多利亚港，是东亚最具视觉冲击力的超高层都市天际线：一面是背靠太平山陡峭山脊拔地而起的中银大厦、IFC 与密集摩天楼壁垒，一面是百余年来往穿梭的复古绿白「天星小轮」。黄昏时分从尖沙咀星光大道顺游至太平山卢吉道栈道，山海与钢铁巨构在夜幕下同时点亮。',
+    subSpots: [
+      { name: '尖沙咀海滨花园 · 天星小轮 & 太平山卢吉道俯瞰机位', detail: '22.2900°N, 114.1700°E · 建议日落前乘天星小轮过海后上山看蓝调时刻亮灯' }
+    ],
+    photos: [
+      { wiki: ['en', 'Victoria_Harbour'], backupQuery: 'Victoria Harbour Hong Kong skyline night', caption: '中国香港维多利亚港——港岛摩天楼天际线与海面霓虹夜色' }
+    ]
+  },
 
   // ==================== Line 07 ·【黄沙与孤岛掩埋的诸神】(7) ====================
   {
@@ -1195,6 +1235,142 @@ const ATLAS_WISHLIST_SEED = [
       { wiki: ['en', 'Ahu_Tongariki'], backupQuery: 'Ahu Tongariki Moai Easter Island sunrise', caption: '智利复活节岛——孤悬太平洋海崖上迎接日出的15尊摩艾巨石人像' }
     ]
   },
+  {
+    id: 'wish-suzhou-zhuozhengyuan',
+    lineId: 'line-ruins', lineOrder: 8,
+    name: '苏州 · 拙政园（四大名园之首）',
+    country: '中国', region: '江苏省苏州市姑苏区东北街 178 号',
+    lat: 31.3242, lng: 120.6290, zoom: 15,
+    source: 'user', category: 'ruins',
+    aesthetics: ['消逝的文明·诸神遗迹'],
+    work: '始建于明正德年间的江南水乡古典园林巅峰 · 借景北寺塔与听雨轩荷风',
+    bgmScore: null,
+    summary: '以水为脉、步移景异的明代江南私家园林典范，远香堂与三十六鸳鸯馆映照疏影残荷',
+    intro: '始建于明正德四年（1509 年）的苏州拙政园，与中国四大名园并列而居江南园林之首。全园以宽阔池水为中心，分东、中、西三部分，借助精巧的漏窗、曲廊与假山巧妙「借景」园外北寺塔；清晨七点半开园首批入园，可在薄雾未散时独享远香堂、小飞虹朱廊与见山楼的静谧水墨意境。',
+    subSpots: [
+      { name: '远香堂 · 小飞虹廊桥 · 见山楼与三十六鸳鸯馆', detail: '31.3242°N, 120.6290°E · 紧邻苏州博物馆与狮子林，强烈建议 07:30 开园第一波进园避开人潮' }
+    ],
+    photos: [
+      { wiki: ['en', 'Humble_Administrator%27s_Garden'], backupQuery: 'Humble Administrators Garden Suzhou', caption: '江苏苏州拙政园——明代江南水乡古典园林巅峰' }
+    ]
+  },
+  {
+    id: 'wish-lanzhou-beilin',
+    lineId: 'line-ruins', lineOrder: 9,
+    name: '兰州 · 兰州碑林（白塔山西峰）',
+    country: '中国', region: '甘肃省兰州市城关区黄河北岸 · 白塔山公园西峰',
+    lat: 36.0680, lng: 103.8120, zoom: 15,
+    source: 'user', category: 'ruins',
+    aesthetics: ['消逝的文明·诸神遗迹'],
+    work: '俯瞰黄河铁桥与金城关的西北书法石刻艺术长廊',
+    bgmScore: null,
+    summary: '依傍白塔山西峰山势而建的西北碑刻殿堂，汇集敦煌写经、西夏碑铭与丝路历代名碑拓刻',
+    intro: '坐落于黄河北岸白塔山西峰的兰州碑林，将甘肃从汉简、敦煌写经、唐代碑碣到历代名家墨迹精刻于亭台回廊之间，堪称浓缩半部西北书法与丝路文献史的露天石刻博物馆；登临碑林高处观景台还可隔中山铁桥南望黄河穿城奔涌。',
+    subSpots: [
+      { name: '白塔山西峰 · 兰州碑林长廊 & 中山桥俯瞰台', detail: '36.0680°N, 103.8120°E · 可由中山桥北端白塔山公园登山或乘跨黄河索道联动游览' }
+    ],
+    photos: [
+      { wiki: ['en', 'White_Pagoda_Mountain'], backupQuery: 'Lanzhou Baitashan Yellow River Zhongshan Bridge', caption: '甘肃兰州白塔山与黄河中山桥——兰州碑林所在地' }
+    ]
+  },
+  {
+    id: 'wish-hangzhou-huanggongwang',
+    lineId: 'line-ruins', lineOrder: 10,
+    extraLines: ['line-nature'],
+    name: '杭州富阳 · 黄公望隐居地（《富春山居图》实景）',
+    country: '中国', region: '浙江省杭州市富阳区东洲街道黄公望村',
+    lat: 30.0890, lng: 120.0070, zoom: 14,
+    source: 'user', category: 'ruins',
+    aesthetics: ['消逝的文明·诸神遗迹'],
+    work: '元代画圣黄公望晚年结庐隐居、创作传世长卷《富春山居图》之地',
+    bgmScore: null,
+    summary: '隐匿于富春江北岸庙山坞竹林深处的南楼草堂遗址，烟雨苍翠间重现《富春山居图》画境',
+    intro: '元代山水画宗师“元四家之首”黄公望晚年归隐富春江畔庙山坞，在此构筑「小洞天」与「南楼」，历时数年完成传世水墨巅峰《富春山居图》。景区顺着幽深修竹山涧拾级而上，串联黄公望纪念馆、小洞天结庐原址与江畔观景台，雨后云岚绕山时恰如行走于六百年前的纸本水墨长卷之中。',
+    subSpots: [
+      { name: '黄公望纪念馆 & 小洞天南楼隐居遗址', detail: '30.0890°N, 120.0070°E · 杭州市区地铁 6 号线至富阳高桥/受降后打车约 15 分钟可达' }
+    ],
+    photos: [
+      { wiki: ['en', 'Dwelling_in_the_Fuchun_Mountains'], backupQuery: 'Fuchun River Fuyang Hangzhou Huang Gongwang', caption: '浙江杭州富阳——元代黄公望隐居与《富春山居图》画境源地' }
+    ]
+  },
+  {
+    id: 'wish-shaoxing-lanting',
+    lineId: 'line-ruins', lineOrder: 11,
+    name: '绍兴 · 兰亭（《兰亭集序》曲水流觞遗址）',
+    country: '中国', region: '浙江省绍兴市柯桥区兰亭街道兰渚山麓',
+    lat: 29.9290, lng: 120.4960, zoom: 15,
+    source: 'user', category: 'ruins',
+    aesthetics: ['消逝的文明·诸神遗迹'],
+    work: '东晋永和九年王羲之修禊赋诗、写就“天下第一行书”《兰亭集序》的文脉圣地',
+    bgmScore: null,
+    summary: '茂林修竹掩映的流觞亭、鹅池碑与王右军祠，“此地有崇山峻岭，茂林修竹，又有清流激湍”原貌',
+    intro: '东晋永和九年（353 年）三月初三上巳节，书圣王羲之与谢安等四十二位名士雅集于会稽山阴兰亭，沿蜿蜒曲水放羽觞饮酒赋诗，乘兴挥毫写下千古绝唱《兰亭集序》。今日园内鹅池双字碑、康熙御笔兰亭碑、流觞亭弯溪与古墨华亭依然清幽雅致，雨天竹影摇曳极有魏晋风骨。',
+    subSpots: [
+      { name: '鹅池碑 · 曲水流觞溪 & 兰亭书法博物馆', detail: '29.9290°N, 120.4960°E · 绍兴市区乘公交 3/303 路或打车约 25 分钟直达，可联动鲁迅故里/东湖' }
+    ],
+    photos: [
+      { wiki: ['en', 'Orchid_Pavilion'], backupQuery: 'Lanting Orchid Pavilion Shaoxing calligraphy', caption: '浙江绍兴兰亭——王羲之《兰亭集序》曲水流觞遗址' }
+    ]
+  },
+  {
+    id: 'wish-kyoto-ryoanji',
+    lineId: 'line-ruins', lineOrder: 12,
+    name: '京都 · 龙安寺枯山水方丈石庭',
+    country: '日本', region: '京都府京都市右京区龙安寺御陵下町',
+    lat: 35.0344, lng: 135.7183, zoom: 15,
+    source: 'user', category: 'ruins',
+    aesthetics: ['消逝的文明·诸神遗迹', '巨大·无机质'],
+    work: '日本枯山水禅宗美学极境 · 15块岩石无论从哪个角度都无法一次看全的“虎负子渡河”白砂庭园',
+    bgmScore: null,
+    summary: '一堵低矮油土墙内，白砂耙出波纹，15块青石在极简留白中构成永远留有一块在视野盲区的禅意几何',
+    intro: '建于 1450 年的世界文化遗产京都龙安寺，以方丈南侧宽仅 25 米、深 10 米的「枯山水石庭」闻名世界：庭内不植一草一木，唯有精细耙出涟漪纹路的白砂与五组共 15 块青灰山石。玄妙的是，无论站在方丈木廊的哪一个位置平视，总有至少一块石头被前石遮挡而只能看到 14 块，唯有极简、静默与克制的空间留白在时光中凝固。',
+    subSpots: [
+      { name: '龙安寺方丈枯山水石庭 & 吾唯足知蹲踞（钱币石水钵）', detail: '35.0344°N, 135.7183°E · 岚电「龙安寺站」步行 7 分钟，建议 08:00 开门即入坐廊檐静观' }
+    ],
+    photos: [
+      { wiki: ['en', 'Ryōan-ji'], backupQuery: 'Ryoan-ji Zen rock garden Kyoto karesansui', caption: '日本京都龙安寺——极致留白与几何禅意的方丈枯山水石庭' }
+    ]
+  },
+  {
+    id: 'wish-osaka-tenshukaku',
+    lineId: 'line-ruins', lineOrder: 13,
+    name: '大阪 · 大阪城天守阁',
+    country: '日本', region: '大阪府大阪市中央区大阪城（兼览姬路城白鹭大天守）',
+    lat: 34.6873, lng: 135.5259, zoom: 15,
+    source: 'user', category: 'ruins',
+    aesthetics: ['消逝的文明·诸神遗迹', '巨大·无机质'],
+    work: '丰臣秀吉天下名城 · 巨型花岗岩护城石垣与白墙黑漆金箔虎伏天守',
+    bgmScore: null,
+    summary: '宽阔内濠与巨石砌筑的“蛸石”高墙之上，5 层 8 阶飞檐碧瓦、金鯱闪耀的日本战国时代象征天守阁',
+    intro: '矗立在大阪市中心森之宫巨石护城河畔的「大阪城天守阁」，由丰臣秀吉于 1583 年奠基修筑（现存建筑为 1931 年市民集资复建的钢筋混凝土复兴天守，内部为丰臣秀吉与大坂夏之阵历史博物馆）。高耸入云的干砌巨型石垣与白壁金箔伏虎装饰极具武家城塞魄力；若想看日本现存未曾战火损毁的国宝原装木构大天守，也可顺访兵库西侧 1 小时的「姬路城」。',
+    subSpots: [
+      { name: '大阪城天守阁展望台 & 西之丸庭园 / 本丸巨石「蛸石」', detail: '34.6873°N, 135.5259°E · JR 大阪城公园站或地铁谷町四丁目站步行 12 分钟' },
+      { name: '拓展参考 · 姬路城国宝现存大天守（白鹭城）', detail: '34.8394°N, 134.6939°E · 与书写山圆教寺同在兵库县姬路市，400 年原装木构天守' }
+    ],
+    photos: [
+      { wiki: ['en', 'Osaka_Castle'], backupQuery: 'Osaka Castle Tenshukaku moat Japan', caption: '日本大阪城天守阁——巨石护城垣之上的战国时代名城象征' }
+    ]
+  },
+  {
+    id: 'wish-venice-sanmarco',
+    lineId: 'line-ruins', lineOrder: 14,
+    extraLines: ['line-acg'],
+    name: '威尼斯 · 圣马可广场（CS 运河原型）',
+    country: '意大利', region: '威尼托大区威尼斯圣马可区',
+    lat: 45.4339, lng: 12.3381, zoom: 15,
+    source: 'user', category: 'ruins',
+    aesthetics: ['消逝的文明·诸神遗迹', '圣地巡礼'],
+    work: '《Counter-Strike (CS:GO / CS2)》地图 de_canals 原型 · 拜占庭金顶圣殿与钟楼广场',
+    bgmScore: null,
+    summary: '拿破仑口中“欧洲最美的客厅”，同时也是《反恐精英》经典爆破图「运河水城 de_canals」的现实空间原型',
+    intro: '铺满几何白色大理石方砖的威尼斯圣马可广场（Piazza San Marco），东端矗立着镶满金色马赛克的拜占庭式圣马可大教堂、98.6 米高砖红钟楼与粉白哥特式总督府，南面直接敞向水波潋滟的圣马可大运河与贡多拉码头。\n对于 FPS 玩家而言，这片由大教堂拱廊、窄桥、石阶与小运河交织的街区（及紧邻的里亚托桥周边水道），正是《CS:GO / CS2》爆破模式地图「运河水城（de_canals）」的直接建筑与空间蓝本！',
+    subSpots: [
+      { name: '圣马可大教堂 · 钟楼登顶 & 总督府叹息桥水巷', detail: '45.4339°N, 12.3381°E · 日出清晨 06:30 无游客时独占大理石地面倒影与钟楼晨光' }
+    ],
+    photos: [
+      { wiki: ['en', 'Piazza_San_Marco'], backupQuery: 'Piazza San Marco Venice Basilica Campanile', caption: '意大利威尼斯圣马可广场——拜占庭金顶圣殿与《CS》运河水城原型' }
+    ]
+  },
 
   // ==================== Line 08 ·【北美荒野公路与冰川雷霆】(7) ====================
   {
@@ -1455,20 +1631,21 @@ const ATLAS_WISHLIST_SEED = [
   {
     id: 'wish-ningxia-tengger',
     lineId: 'line-nature', lineOrder: 20,
-    name: '宁夏中卫 · 腾格里沙漠（沙坡头 & 沙漠观星）',
-    country: '中国', region: '宁夏回族自治区中卫市 · 沙坡头 & 腾格里沙漠腹地',
+    name: '宁夏中卫 · 腾格里沙漠（沙坡头 & 五湖穿越）',
+    country: '中国', region: '宁夏回族自治区中卫市 · 沙坡头 & 阿拉善腾格里腹地',
     lat: 37.4561, lng: 105.0028, zoom: 11,
     source: 'user', category: 'mega',
     aesthetics: ['巨大·无机质'],
-    work: '中国第四大沙漠 · 黄河大拐弯与无垠金色沙海交汇，「大漠孤烟直，长河落日圆」实景地',
+    work: '中国第四大沙漠 · 黄河大拐弯与腾格里五湖穿越（乌兰湖地球之心）',
     bgmScore: null,
-    summary: '黄河与腾格里浩瀚金色沙丘直接相撞的边塞奇观，深入沙漠腹地露营守极暗璀璨银河与“五湖穿越”',
-    intro: '王维名句“大漠孤烟直，长河落日圆”的灵感地——宁夏中卫沙坡头坐落在腾格里沙漠东南缘与黄河大拐弯交汇处，南岸是翠绿黄河灌区，北岸瞬间化作连绵起伏的纯金沙海。既可乘越野车深入腹地打卡粉红乌兰湖与五湖穿越，也可以在远离光污染的沙漠营地静待银河横跨沙脊，顺路还能打卡银川荒原上的「西夏王陵」。',
+    summary: '黄河与腾格里浩瀚金色沙丘直接相撞的边塞奇观，深入沙漠腹地越野“五湖穿越”并守候极暗璀璨银河',
+    intro: '王维名句“大漠孤烟直，长河落日圆”的灵感地——宁夏中卫沙坡头坐落在腾格里沙漠东南缘与黄河大拐弯交汇处，南岸是翠绿黄河灌区，北岸瞬间化作连绵起伏的纯金沙海。既可深入阿拉善—中卫交界腹地完成经典「腾格里五湖穿越」（串联粉红如地球心脏般的乌兰湖、天鹅湖、驼湖等沙漠盐湖），也可以在远离光污染的沙漠营地静待银河横跨沙脊，顺路还能打卡银川荒原上的「西夏王陵」。',
     subSpots: [
-      { name: '沙坡头黄河大拐弯 · 66号公路 & 腾格里沙漠腹地星空营地', detail: '37.4561°N, 105.0028°E · 5—10月最适宜沙漠徒步与观星，昼夜温差大备防风抓绒' }
+      { name: '沙坡头黄河大拐弯 · 66号公路 & 腾格里沙漠星空营地', detail: '37.4561°N, 105.0028°E · 5—10月最适宜沙漠徒步与观星，昼夜温差大备防风抓绒' },
+      { name: '腾格里沙漠五湖穿越（乌兰湖 / 驼湖 / 太阳湖 / 月亮湖 / 吉他湖）', detail: '38.4900°N, 105.4100°E · 银川或中卫出发越野穿越，9—10月盐湖粉红“地球之心”乌兰湖色泽最艳丽' }
     ],
     photos: [
-      { wiki: ['en', 'Tengger_Desert'], backupQuery: 'Tengger Desert Shapotou Zhongwei Ningxia dunes', caption: '宁夏中卫腾格里沙漠——绵延无垠的金色沙海与大漠星空' }
+      { wiki: ['en', 'Tengger_Desert'], backupQuery: 'Tengger Desert Shapotou Zhongwei Ningxia dunes', caption: '宁夏中卫与阿拉善腾格里沙漠——绵延无垠的金色沙海、五湖穿越与大漠星空' }
     ]
   },
   {
@@ -1490,6 +1667,101 @@ const ATLAS_WISHLIST_SEED = [
     photos: [
       { src: 'https://upload.wikimedia.org/wikipedia/commons/2/2a/%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92%E7%AB%8B%E5%B1%B1_%E9%9B%AA%E3%81%AE%E5%A4%A7%E8%B0%B7.jpg', backupQuery: 'Tateyama Kurobe Yuki-no-Otani snow wall Murodo', caption: '立山黑部阿尔卑斯路线 · 室堂「雪之大谷」——高达近二十米的纯白雪墙公路' },
       { src: 'https://upload.wikimedia.org/wikipedia/commons/8/89/20090503yukinoohtani02.JPG', backupQuery: 'Yuki-no-Otani Tateyama snow wall bus', caption: '高原巴士穿行于立山雪壁峡谷之间，直观呈现惊人的雪墙尺度' }
+    ]
+  },
+  {
+    id: 'wish-guilin-lijiang',
+    lineId: 'line-nature', lineOrder: 22,
+    name: '桂林阳朔 · 漓江竹筏漂流（杨堤—兴坪段）',
+    country: '中国', region: '广西壮族自治区桂林市阳朔县 · 兴坪镇漓江精华段',
+    lat: 24.9335, lng: 110.5280, zoom: 12,
+    source: 'user', category: 'nature',
+    aesthetics: ['巨大·无机质'],
+    work: '喀斯特峰林画卷与 20 元人民币背面取景地 · 九马画山至兴坪九曲江湾',
+    bgmScore: null,
+    summary: '乘竹筏穿梭在墨绿碧波与拔地而起的喀斯特青峰之间，烟雨薄雾如天然水墨千里长卷',
+    intro: '桂林山水甲天下的精华全部浓缩在「杨堤—九马画山—兴坪古镇」一段约两小时的漓江竹筏漂流：两岸成群锥状石灰岩孤峰倒映在清澈见底的江水中，绕过二十元人民币背面实景地「黄布倒影」，阴雨天云雾缠绕山腰时比晴天更具水墨意境；若偏好小众静谧，也可在阳朔联动遇龙河人工竹筏漂流。',
+    subSpots: [
+      { name: '兴坪码头 · 黄布倒影（20元人民币取景地）& 相公山日出', detail: '24.9335°N, 110.5280°E · 遇龙河段为纯人工撑筏，漓江精华段杨堤至兴坪可提前预约竹筏票' }
+    ],
+    photos: [
+      { wiki: ['en', 'Li_River_(Guangxi)'], backupQuery: 'Li River Guilin Xingping karst peaks bamboo raft', caption: '广西桂林阳朔漓江——喀斯特峰林倒映碧波的水墨漂流长卷' }
+    ]
+  },
+  {
+    id: 'wish-aus-gold-coast',
+    lineId: 'line-nature', lineOrder: 23,
+    name: '昆士兰 · 黄金海岸（Gold Coast）',
+    country: '澳大利亚', region: '昆士兰州东南部 · 冲浪者天堂 & 伯利角国家公园',
+    lat: -28.0003, lng: 153.4309, zoom: 12,
+    source: 'user', category: 'nature',
+    aesthetics: ['巨大·无机质'],
+    work: '57公里笔直金沙冲浪海岸线 · 天际线紧贴太平洋白浪的阳光之城',
+    bgmScore: null,
+    summary: '延绵数十公里的金色冲浪沙滩、冲浪者天堂高楼剪影，以及伯利角与可伦宾野生动物保护区海岸',
+    intro: '澳大利亚昆士兰州南端的黄金海岸（Gold Coast）拥有长达 57 公里的笔直金色沙滩与南太平洋滚滚白浪：白天在「冲浪者天堂（Surfers Paradise）」看冲浪客迎浪起乘、登上 Q1 大厦 77 层观景台俯瞰海岸线弧度，向南步行绕过玄武岩海岬「伯利角（Burleigh Heads）」俯瞰林立天际线与碧绿海湾，还能顺游内陆 Springbrook 蓝光萤火虫雨林。',
+    subSpots: [
+      { name: 'Surfers Paradise 海滩 & Burleigh Heads 海岸海岬步道', detail: '28.0003°S, 153.4309°E · 从布里斯班乘机场快线或火车约 1.5 小时直达' }
+    ],
+    photos: [
+      { wiki: ['en', 'Gold_Coast,_Queensland'], backupQuery: 'Gold Coast Surfers Paradise Queensland beach', caption: '澳大利亚黄金海岸——绵延数十公里的南太平洋冲浪沙滩与天际线' }
+    ]
+  },
+  {
+    id: 'wish-aus-gerringong',
+    lineId: 'line-nature', lineOrder: 24,
+    name: '新南威尔士 · 格林贡（Gerringong 海岸绿丘）',
+    country: '澳大利亚', region: '新南威尔士州伊拉瓦拉海岸 · Werri Beach & Kiama 沿海步道',
+    lat: -34.7457, lng: 150.8274, zoom: 13,
+    source: 'user', category: 'nature',
+    aesthetics: ['巨大·无机质'],
+    work: '碧海白浪直撞翡翠牧场起伏绿丘的澳洲东海岸秘境小镇',
+    bgmScore: null,
+    summary: '悉尼南下两小时即达的太平洋悬崖牧场小镇，绿油油山坡直接延伸到 Werri 海滩与玄武岩悬崖海浪旁',
+    intro: '距离悉尼以南约 130 公里的海滨小镇 Gerringong，拥有澳洲新南威尔士南海岸最治愈的反差地貌——连绵起伏如桌面壁纸般翠绿的乳牛牧场山丘一路滑向悬崖边缘，紧贴着湛蓝南太平洋的 Werri Beach 浪花与玄武岩海蚀礁石！沿 Kiama—Gerringong Coastal Walk 海岸线草坡徒步 6 公里，一边是草地牛群、一边是悬崖拍浪，冬季还有机会在岸边看到座头鲸迁徙喷水。',
+    subSpots: [
+      { name: 'Werri Beach · Gerringong Whale Watching Platform & Kiama 海岸步道', detail: '34.7457°S, 150.8274°E · 悉尼中央车站乘 South Coast Line 火车约 2 小时直达 Gerringong 站' }
+    ],
+    photos: [
+      { wiki: ['en', 'Gerringong'], backupQuery: 'Gerringong Werri Beach NSW coast green hills', caption: '澳大利亚新南威尔士格林贡（Gerringong）——翡翠牧场绿丘紧邻太平洋海浪' }
+    ]
+  },
+  {
+    id: 'wish-tanzania-kilimanjaro',
+    lineId: 'line-nature', lineOrder: 25,
+    name: '坦桑尼亚 · 乞力马扎罗山（Uhuru Peak 5895m）',
+    country: '坦桑尼亚', region: '乞力马扎罗区 · 非洲最高峰乌呼鲁峰',
+    lat: -3.0758, lng: 37.3533, zoom: 11,
+    source: 'user', category: 'mega',
+    aesthetics: ['巨大·无机质'],
+    work: '“赤道雪顶”海拔 5,895 米非洲第一高峰 · 从热带雨林一路垂直攀至冰川火山口',
+    bgmScore: null,
+    summary: '世界上最高的独立火山，不需技术绳索即可用 6—7 天徒步跨越五个气候带登顶 5895 米“非洲屋脊”',
+    intro: '孤傲耸立在东非坦桑尼亚与肯尼亚边境大草原之上的乞力马扎罗山，是世界七大洲最高峰中唯一不需专业冰爪技术攀登却能直抵近六千米雪线之上的「自由之峰（Uhuru Peak, 5,895m）」。在 Machame 或 Lemosho 路线约 6—7 天重装向导徒步中，你会从赤道热带雨林、千里石楠荒原、外星月球般的火山砾石沙漠，一路在星光下冲顶看见赤道万年冰川在第一缕金色日出中燃烧。',
+    subSpots: [
+      { name: 'Uhuru Peak (5,895m) & Machame / Lemosho 登山线', detail: '3.0758°S, 37.3533°E · 以莫希（Moshi）或阿鲁沙为大本营，最佳旱季攀登窗口为 1—3 月与 6—10 月' }
+    ],
+    photos: [
+      { wiki: ['en', 'Mount_Kilimanjaro'], backupQuery: 'Mount Kilimanjaro Uhuru Peak glaciers Tanzania', caption: '坦桑尼亚乞力马扎罗山——海拔5895米的非洲之巅与赤道雪峰' }
+    ]
+  },
+  {
+    id: 'wish-sf-twin-peaks',
+    lineId: 'line-nature', lineOrder: 26,
+    name: '旧金山 · 双子峰山顶观景台（Twin Peaks Summit）',
+    country: '美国', region: '加利福尼亚州旧金山市中心 · 海拔 281m 360° 全景山巅',
+    lat: 37.7516, lng: -122.4477, zoom: 14,
+    source: 'user', category: 'nature',
+    aesthetics: ['巨大·无机质'],
+    work: '俯瞰整条 Market Street 笔直刺向海湾大桥与金门海峡云雾的旧金山制高点',
+    bgmScore: null,
+    summary: '海拔 281 米的双峰山顶观景台，360° 无遮挡俯瞰旧金山棋盘街道、金门大桥与太平洋海雾奔涌入城',
+    intro: '位于旧金山地理几何中心的两座草丘山巅「Twin Peaks」，虽然海拔仅 281 米，却是全旧金山视野最开阔的免费 360° 制高点：向东北望去，笔直的 Market Street 一直延展到市中心摩天楼群与海湾大桥；向北可眺望横跨金门海峡的赤红金门大桥与太平洋雾瀑越过山脊倾泻而下。日落蓝调时刻风极强，务必带防风外套守候万家灯火与车流光轨。',
+    subSpots: [
+      { name: 'Christmas Tree Point Road 观景台 & North/South Peak 步道', detail: '37.7516°N, 122.4477°W · 山顶风大降温快，黄昏日落前后一小时与夜景最佳' }
+    ],
+    photos: [
+      { wiki: ['en', 'Twin_Peaks_(San_Francisco)'], backupQuery: 'Twin Peaks San Francisco Market Street skyline dusk', caption: '美国旧金山双子峰山顶（Twin Peaks Summit）——俯瞰整座港湾与城市天际线' }
     ]
   },
 
@@ -1662,6 +1934,26 @@ const ATLAS_WISHLIST_SEED = [
     ],
     photos: [
       { wiki: ['en', 'Xiangsheng'], backupQuery: 'Tianjin Mingliu Teahouse Xiangsheng performance', caption: '天津名流茶馆相声演出现场——原汁原味津味市井曲艺体验' }
+    ]
+  },
+  {
+    id: 'wish-hangzhou-tea-museum',
+    lineId: 'line-bloom', lineOrder: 10,
+    extraLines: ['line-ruins'],
+    name: '杭州西湖 · 中国茶叶博物馆（双峰园区）',
+    country: '中国', region: '浙江省杭州市西湖区龙井路 88 号（双峰村茶园腹地）',
+    lat: 30.2347, lng: 120.1156, zoom: 15,
+    source: 'user', category: 'festival',
+    aesthetics: ['人文祭典', '消逝的文明·诸神遗迹'],
+    work: '掩映在西湖龙井梯田茶山中的江南庭院茶文化博物馆（中国唯一国家级茶专题博物馆）',
+    bgmScore: null,
+    summary: '白墙黛瓦散落在成片青翠西湖龙井茶园之间的双峰馆区，集茶史展陈、宋代点茶与茶山小径于一体',
+    intro: '坐落于西湖西南群山龙井路双峰村的中国茶叶博物馆（双峰馆区），馆舍建筑本身没有围墙，而是化整为零散落在叠翠起伏的龙井茶垄与溪涧木桥之间。馆内系统展陈中国茶史、六大茶类标本与历代茶具珍品，走出展厅便是清新的茶园梯田与茅家埠森林步道，春茶采摘季（3—4月）与深秋桂花季体验尤为惬意。',
+    subSpots: [
+      { name: '中国茶叶博物馆双峰馆区 · 茶史馆 & 周边龙井茶山步道', detail: '30.2347°N, 120.1156°E · 公交 27/87 路「双峰站」下即达（注意周一闭馆）' }
+    ],
+    photos: [
+      { wiki: ['en', 'China_National_Tea_Museum'], backupQuery: 'China National Tea Museum Hangzhou Longjing tea fields', caption: '浙江杭州中国茶叶博物馆双峰园区——隐于龙井茶山间的江南白墙茶庭' }
     ]
   },
 
@@ -1952,6 +2244,27 @@ const ATLAS_WISHLIST_SEED = [
     ],
     photos: [
       { wiki: ['ja', '弁天島_(浜松市)'], backupQuery: 'Bentenjima Lake Hamana torii Hamamatsu', caption: '静冈滨名湖辨天岛与渚园——《摇曳露营△》第2季志摩凛跨年单人露营圣地' }
+    ]
+  },
+  {
+    id: 'wish-yurucamp-kimikura',
+    lineId: 'line-acg-jp', lineOrder: 8.7,
+    name: '静冈挂川 · 日本茶きみくら 本店（摇曳露营 S2 EP2 焙茶店）',
+    country: '日本', region: '静冈县挂川市板沢 510-5（东名挂川 IC 旁）',
+    lat: 34.7520, lng: 138.0329, zoom: 15,
+    source: 'user', category: 'acg',
+    aesthetics: ['圣地巡礼'],
+    work: '《摇曳露营△ SEASON 2》第2话 志摩凛品茶焙茶店原型（作中店名「たかくら」）',
+    workKey: '摇曳露营△',
+    anitabiId: 207195,
+    bgmScore: 8,
+    summary: '志摩凛元旦后在静冈挂川探访的茶叶名店原型，二楼和风茶寮现点抹茶提拉米苏与静冈深蒸焙茶',
+    intro: '位于静冈县挂川市板沢 510-5 的老牌制茶名店「日本茶きみくら 本店（Nihoncha Kimikura Honten）」，正是《摇曳露营△》第 2 季第 2 话里志摩凛独自骑小摩托顺访、坐在二楼窗边惬意品茶的茶店「たかくら」实景原型！一楼可试饮并选购联名款挂川深蒸绿茶与焙茶（ほうじ茶），二楼「茶寮」现点现冲配以抹茶提拉米苏，窗外便是日式枯山水小庭院。',
+    subSpots: [
+      { name: '日本茶きみくら 本店 1F 茶铺 & 2F 茶寮（510-5 Itasawa, Kakegawa）', detail: '34.7520°N, 138.0329°E · JR东海道线挂川站南口打车约 8 分钟（步行约 25 分钟），可顺路串联滨名湖渚园' }
+    ],
+    photos: [
+      { wiki: ['ja', '掛川市'], backupQuery: 'Nihoncha Kimikura Kakegawa Shizuoka tea', caption: '静冈挂川「日本茶きみくら 本店」——《摇曳露营△》S2 第2话志摩凛品茶焙茶店原型' }
     ]
   },
   {
@@ -2517,6 +2830,46 @@ const ATLAS_WISHLIST_SEED = [
     photos: [
       { wiki: ['en', 'Yongsan_Station'], backupQuery: 'Yongsan IPark Mall Seoul station', caption: '首尔龙山站 I\'Park Mall——《蔚蓝档案》官方常设主题咖啡馆 Cafe Memorial 所在地' }
     ]
+  },
+  {
+    id: 'wish-osaka-reiwa-ramen',
+    lineId: 'line-acg',
+    name: '大阪本町 · クセが強い麺屋 れいわ（JOJO 主题拉面）',
+    country: '日本', region: '大阪府大阪市中央区博劳町 4-7-1（本町站 / 心斋桥站步行 5 分钟）',
+    lat: 34.6788, lng: 135.4981, zoom: 16,
+    source: 'user', category: 'acg',
+    aesthetics: ['圣地巡礼'],
+    work: '《JOJO的奇妙冒险》梗浓度拉满的「个性超强」主题拉面店（Kuse ga Tsuyoi Menya Reiwa）',
+    workKey: 'JOJO的奇妙冒险',
+    bgmScore: null,
+    summary: '门口挂满「ゴゴゴゴ」拟音与石假面、店内满墙 JOJO 周边与高燃台词甩面演出的大阪本町神级主题拉面',
+    intro: '藏在大阪中央区博劳町办公街区一楼的「クセが強い麺屋 れいわ（Kuse ga Tsuyoi Menya Reiwa）」，直译就是“个性超强的面屋令和”：从招牌上的石仮面与片假名「ゴゴゴゴ」、店内铺天盖地的 JOJO 手办挂画，到店主充满戏剧张力的呼喊甩面仪式，替身使者氛围拉满！而且并非空有噱头，主打的浓厚鸡白汤、豚骨拉面与香菜特色面口碑极佳，晚上或周末去建议错峰排队。',
+    subSpots: [
+      { name: 'クセが強い麺屋 れいわ（大阪市中央区博労町 4-7-1）', detail: '34.6788°N, 135.4981°E · 大阪地铁御堂筋线「本町站」15号出口或「心斋桥站」步行约 5 分钟' }
+    ],
+    photos: [
+      { wiki: ['en', 'Honmachi,_Osaka'], backupQuery: 'Kuse ga Tsuyoi Menya Reiwa Osaka ramen', caption: '大阪本町「クセが強い麺屋 れいわ」——《JOJO的奇妙冒险》主题浓汤拉面店' }
+    ]
+  },
+  {
+    id: 'wish-kobe-univ-observatory',
+    lineId: 'line-acg',
+    extraLines: ['line-nature'],
+    name: '神户 · 神户大学六甲台观景台（百万夜景秘境）',
+    country: '日本', region: '兵库县神户市滩区六甲台町 1-1（百年纪念馆/眺望馆露台）',
+    lat: 34.7254, lng: 135.2342, zoom: 15,
+    source: 'user', category: 'nature',
+    aesthetics: ['圣地巡礼'],
+    work: '神户学园坡道高处隐蔽免费夜景露台 · 俯瞰大阪湾与神户港湾弧线',
+    bgmScore: null,
+    summary: '依六甲山麓而建的神户大学六甲台第2校区观景露台，不必花钱坐缆车即可俯瞰大阪湾至神户港的璀璨夜色',
+    intro: '依傍六甲山南麓斜坡而建的神户大学六甲台校区，因校园居高临下，百年纪念馆外侧与眺望馆周边露台向来是当地学生私藏的「零元百万夜景秘境」：正前方是阪神高速、神户港岛灯火与一路延伸至大阪湾的璀璨光带。傍晚从阪急六甲站或乘神户市巴士 36 路抵校，坐在露台吹着海风看天色从绯红沉入蓝调，还可顺路串联「神户大桥」与「维纳斯螺旋桥」。',
+    subSpots: [
+      { name: '神户大学六甲台第2校区 · 百年纪念馆/眺望馆露台', detail: '34.7254°N, 135.2342°E · 阪急「六甲站」步行上坡约 18 分钟，或乘神户市巴士 36 路至「神大文理农学部前」下' }
+    ],
+    photos: [
+      { wiki: ['en', 'Kobe_University'], backupQuery: 'Kobe University Rokkodai campus night view Kobe port', caption: '兵库神户大学六甲台校区——俯瞰神户市区与大阪湾的免费高地观景台' }
+    ]
   }
 ];
 
@@ -2561,6 +2914,8 @@ const ATLAS_WISHLIST_SEED = [
     'wish-saitama-gcans':      { lineId: 'line-brutalist', extraLines: ['line-acg'], workKey: 'G弦上的魔王' },
     'wish-korea-dmz':          { lineId: 'line-brutalist', extraLines: ['line-ruins'] },
     'wish-berlin-jewish-museum': { lineId: 'line-brutalist' },
+    'wish-sydney-circular-quay': { lineId: 'line-brutalist', extraLines: ['line-nature'] },
+    'wish-hk-victoria-harbour':  { lineId: 'line-brutalist', extraLines: ['line-nature'] },
 
     // 4. 🏛️ 神代线 (line-ruins)
     'wish-parthenon':          { lineId: 'line-ruins' },
@@ -2579,6 +2934,13 @@ const ATLAS_WISHLIST_SEED = [
     'wish-petra':              { lineId: 'line-ruins' },
     'wish-nemrut-gobekli':     { lineId: 'line-ruins' },
     'wish-easter-island':      { lineId: 'line-ruins' },
+    'wish-suzhou-zhuozhengyuan': { lineId: 'line-ruins' },
+    'wish-lanzhou-beilin':     { lineId: 'line-ruins' },
+    'wish-hangzhou-huanggongwang': { lineId: 'line-ruins', extraLines: ['line-nature'] },
+    'wish-shaoxing-lanting':   { lineId: 'line-ruins' },
+    'wish-kyoto-ryoanji':      { lineId: 'line-ruins' },
+    'wish-osaka-tenshukaku':   { lineId: 'line-ruins' },
+    'wish-venice-sanmarco':    { lineId: 'line-ruins', extraLines: ['line-acg'] },
     'wish-wat-rong-khun':      { lineId: 'line-ruins' },
     'wish-sala-keoku':         { lineId: 'line-ruins' },
     'wish-bali-gwk':           { lineId: 'line-ruins' },
@@ -2605,6 +2967,11 @@ const ATLAS_WISHLIST_SEED = [
     'wish-yunnan-meili':       { lineId: 'line-nature' },
     'wish-ningxia-tengger':    { lineId: 'line-nature' },
     'wish-tateyama-snowwall':  { lineId: 'line-nature' },
+    'wish-guilin-lijiang':     { lineId: 'line-nature' },
+    'wish-aus-gold-coast':     { lineId: 'line-nature' },
+    'wish-aus-gerringong':     { lineId: 'line-nature' },
+    'wish-tanzania-kilimanjaro': { lineId: 'line-nature' },
+    'wish-sf-twin-peaks':      { lineId: 'line-nature' },
 
     // 6. 🔥 生灵祭典线 (line-bloom)
     'wish-hitachi-nemophila':  { lineId: 'line-bloom', extraLines: ['line-acg'], workKey: '葬送的芙莉莲', anitabiId: 400602 },
@@ -2618,6 +2985,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-mexico-muertos':     { lineId: 'line-bloom' },
     'wish-wuhan-onodera-coffee': { lineId: 'line-bloom' },
     'wish-tianjin-xiangsheng': { lineId: 'line-bloom' },
+    'wish-hangzhou-tea-museum': { lineId: 'line-bloom', extraLines: ['line-ruins'] },
 
     // 7. 🎬 圣地巡礼 (line-acg)
     'wish-kanazawa-u':         { lineId: 'line-acg', extraLines: ['line-brutalist'], workKey: 'Angel Beats!', anitabiId: 1851 },
@@ -2632,6 +3000,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-yurucamp-hottarakashi': { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
     'wish-yurucamp-izu':       { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
     'wish-yurucamp-hamanako':  { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
+    'wish-yurucamp-kimikura':  { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
     'wish-grandblue':          { lineId: 'line-acg', workKey: '碧蓝之海', anitabiId: 235130 },
     'wish-shiga-keion':        { lineId: 'line-acg', workKey: '轻音少女', anitabiId: 1424 },
     'wish-kasamatsu':          { lineId: 'line-acg', workKey: '赛马娘', anitabiId: 509297 },
@@ -2642,7 +3011,9 @@ const ATLAS_WISHLIST_SEED = [
     'wish-shimonada':          { lineId: 'line-acg', workKey: '下滩海站 (青春18)' },
     'wish-suwa-lake':          { lineId: 'line-acg', workKey: '你的名字。', anitabiId: 160209 },
     'wish-kamishikimi':        { lineId: 'line-acg', workKey: '萤火之森' },
-    'wish-seoul-bluearchive':  { lineId: 'line-acg', workKey: '蔚蓝档案 Blue Archive' }
+    'wish-seoul-bluearchive':  { lineId: 'line-acg', workKey: '蔚蓝档案 Blue Archive' },
+    'wish-osaka-reiwa-ramen':  { lineId: 'line-acg', workKey: 'JOJO的奇妙冒险' },
+    'wish-kobe-univ-observatory': { lineId: 'line-acg', extraLines: ['line-nature'] }
   };
   for (const item of ATLAS_WISHLIST_SEED) {
     const patch = ENRICH_MAP[item.id];
@@ -2690,6 +3061,8 @@ const ATLAS_WISHLIST_SEED = [
     'wish-saitama-gcans':          '埼玉地下神殿',
     'wish-korea-dmz':              'DMZ非军事区',
     'wish-berlin-jewish-museum':   '柏林犹太人博物馆',
+    'wish-sydney-circular-quay':   '悉尼环形码头站',
+    'wish-hk-victoria-harbour':    '维多利亚港',
     'wish-uruk':                   '乌鲁克遗址',
     'wish-giza-pyramids':          '吉萨金字塔',
     'wish-petra':                  '佩特拉古城',
@@ -2707,6 +3080,13 @@ const ATLAS_WISHLIST_SEED = [
     'wish-xian-terracotta':        '秦始皇兵马俑',
     'wish-dunhuang-mogao':         '莫高窟',
     'wish-easter-island':          '复活节岛摩艾',
+    'wish-suzhou-zhuozhengyuan':   '苏州拙政园',
+    'wish-lanzhou-beilin':         '兰州碑林',
+    'wish-hangzhou-huanggongwang': '黄公望隐居地',
+    'wish-shaoxing-lanting':       '绍兴兰亭',
+    'wish-kyoto-ryoanji':          '龙安寺枯山水',
+    'wish-osaka-tenshukaku':       '大阪城天守阁',
+    'wish-venice-sanmarco':        '圣马可广场',
     'wish-banff-moraine':          '梦莲湖·冰泡湖',
     'wish-haystack-rock':          '草垛岩',
     'wish-general-sherman':        '美洲杉国家公园',
@@ -2722,6 +3102,11 @@ const ATLAS_WISHLIST_SEED = [
     'wish-yunnan-meili':           '梅里雪山',
     'wish-ningxia-tengger':        '腾格里沙漠',
     'wish-tateyama-snowwall':      '立山雪墙公路',
+    'wish-guilin-lijiang':         '漓江漂流',
+    'wish-aus-gold-coast':         '黄金海岸',
+    'wish-aus-gerringong':         'Gerringong',
+    'wish-tanzania-kilimanjaro':   '乞力马扎罗山',
+    'wish-sf-twin-peaks':          'Twin Peaks',
     'wish-hitachi-nemophila':      '常陆粉蝶花海',
     'wish-provence-lavender':      '瓦朗索勒薰衣草',
     'wish-mexico-butterflies':     '帝王蝶蝴蝶谷',
@@ -2731,6 +3116,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-fainting-goat':          '田纳西晕倒羊',
     'wish-wuhan-onodera-coffee':   '小野寺咖啡',
     'wish-tianjin-xiangsheng':     '津味相声茶馆',
+    'wish-hangzhou-tea-museum':    '茶叶博物馆',
     'wish-shetland-uphellyaa':     '维京圣火节',
     'wish-mexico-muertos':         '墨西哥亡灵节',
     'wish-antarctica-chaldea':     '南极迦勒底',
@@ -2745,6 +3131,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-yurucamp-hottarakashi':  'ほったらかし温泉',
     'wish-yurucamp-izu':           '伊豆大室山·堂岛',
     'wish-yurucamp-hamanako':      '辨天岛·渚园',
+    'wish-yurucamp-kimikura':      '日本茶きみくら',
     'wish-grandblue':              '城崎海岸潜点',
     'wish-shiga-keion':            '丰乡旧校舍',
     'wish-kasamatsu':              '笠松赛马场',
@@ -2771,7 +3158,9 @@ const ATLAS_WISHLIST_SEED = [
     'wish-natsu-tunnel-amaharashi':'雨晴海岸',
     'wish-summertime-tomogashima': '和歌山友岛',
     'wish-soraoto-asakura':        '朝仓杷木·浮羽',
-    'wish-seoul-bluearchive':      '蔚蓝档案咖啡馆'
+    'wish-seoul-bluearchive':      '蔚蓝档案咖啡馆',
+    'wish-osaka-reiwa-ramen':      'れいわ拉面',
+    'wish-kobe-univ-observatory':  '神户大学观景台'
   };
   for (const item of ATLAS_WISHLIST_SEED) {
     if (MAP_LABEL_MAP[item.id]) item.mapLabel = MAP_LABEL_MAP[item.id];
