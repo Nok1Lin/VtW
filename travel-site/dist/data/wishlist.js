@@ -745,6 +745,24 @@ const ATLAS_WISHLIST_SEED = [
     ]
   },
   {
+    id: 'wish-las-vegas-sphere',
+    lineId: 'line-brutalist', lineOrder: 6.5,
+    name: '拉斯维加斯 · Sphere 巨球',
+    country: '美国', region: '内华达州拉斯维加斯 · 威尼斯人度假村（255 Sands Ave）',
+    lat: 36.12111, lng: -115.16194, zoom: 15,
+    source: 'user', category: 'mega',
+    aesthetics: ['巨大·无机质', '奇观'],
+    work: 'Sphere 沉浸式演出场馆与 Exosphere 巨型 LED 外墙',
+    summary: '拉斯维加斯大道旁的球形沉浸式演出场馆，外墙是一整面可编程 LED 显示屏。',
+    intro: '拉斯维加斯的 Sphere（威尼斯人度假村 Sphere at The Venetian Resort）以巨型球体外观和环绕式 LED 外墙 Exosphere 闻名。可在场馆外观察不同影像内容，也可另行购票进入观看沉浸式演出。',
+    subSpots: [
+      { name: 'Sphere 外观与 Exosphere', detail: '36.12111°N, 115.16194°W · 255 Sands Ave, Las Vegas, NV 89169' }
+    ],
+    photos: [
+      { wiki: ['en', 'Sphere_(venue)'], backupQuery: 'Sphere Las Vegas Exosphere night', caption: '拉斯维加斯 Sphere 巨球与 Exosphere 外墙' }
+    ]
+  },
+  {
     id: 'wish-bigsight-madoka',
     lineId: 'line-brutalist', lineOrder: 7,
     name: '东京台场 · 有明国际展示场 Big Sight',
