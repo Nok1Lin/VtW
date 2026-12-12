@@ -2220,6 +2220,24 @@ const ATLAS_WISHLIST_SEED = [
     ]
   },
   {
+    id: 'wish-yurucamp-shigureyaki',
+    lineId: 'line-acg-jp', lineOrder: 8.3,
+    name: '富士宫 · お好み食堂 伊東（时雨烧）',
+    country: '日本', region: '静冈县富士宫市淀师 468-2（S2 第 7 话）',
+    lat: 35.24119773, lng: 138.59655374, zoom: 16,
+    source: 'user', category: 'food',
+    aesthetics: ['美食体验', '圣地巡礼'],
+    work: '《摇曳露营△ SEASON 2》第 7 话 · 抚子初次独自外食',
+    summary: '到富士宫老店「お好み食堂 伊東」品尝时雨烧：把富士宫炒面夹入大阪烧的当地美食。',
+    intro: '《摇曳露营△ SEASON 2》第 7 话中，抚子在姐姐推荐下到「お好み食堂 伊東」吃时雨烧。时雨烧是在大阪烧中加入富士宫炒面的当地料理；富士宫观光协会也将这家店列为时雨烧名店。',
+    subSpots: [
+      { name: 'お好み食堂 伊東 · 时雨烧', detail: '35.24120°N, 138.59655°E · 静冈县富士宫市淀师 468-2；店休日与营业时间出发前确认' }
+    ],
+    photos: [
+      { backupQuery: 'お好み食堂 伊東 富士宮 しぐれ焼き', caption: '富士宫「お好み食堂 伊東」的时雨烧' }
+    ]
+  },
+  {
     id: 'wish-yurucamp-izu',
     lineId: 'line-acg-jp', lineOrder: 8.4,
     name: '伊豆半岛 · 大室山 & 稻取细野高原 & 西伊豆堂岛',
@@ -3033,6 +3051,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-hakone-eva':         { lineId: 'line-acg', workKey: '新世纪福音战士 EVA', anitabiId: 265 },
     'wish-yurucamp':           { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
     'wish-yurucamp-hottarakashi': { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
+    'wish-yurucamp-shigureyaki': { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
     'wish-yurucamp-izu':       { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
     'wish-yurucamp-hamanako':  { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
     'wish-yurucamp-kimikura':  { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 },
@@ -3164,6 +3183,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-hakone-eva':             '箱根芦之湖',
     'wish-yurucamp':               '本栖湖浩庵',
     'wish-yurucamp-hottarakashi':  'ほったらかし温泉',
+    'wish-yurucamp-shigureyaki':   '富士宫·时雨烧',
     'wish-yurucamp-izu':           '伊豆大室山·堂岛',
     'wish-yurucamp-hamanako':      '辨天岛·渚园',
     'wish-yurucamp-kimikura':      '日本茶きみくら',
