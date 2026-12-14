@@ -2496,7 +2496,7 @@ const ATLAS_WISHLIST_SEED = [
   },
   {
     id: 'wish-kamishikimi',
-    lineId: 'line-acg-jp', lineOrder: 17,
+    lineId: 'line-acg-jp', lineOrder: 17.2,
     name: '阿苏 · 上色见熊野座神社（《萤火之森》圣地）',
     country: '日本', region: '熊本县阿苏郡高森町（九州阿苏火山南麓深林）',
     lat: 32.8364, lng: 131.1481, zoom: 14,
@@ -2923,6 +2923,83 @@ const ATLAS_WISHLIST_SEED = [
     photos: [
       { wiki: ['en', 'Kobe_University'], backupQuery: 'Kobe University Rokkodai campus night view Kobe port', caption: '兵库神户大学六甲台校区——俯瞰神户市区与大阪湾的免费高地观景台' }
     ]
+  },
+  {
+    id: 'wish-izu-wasabi-ice',
+    lineId: 'line-acg-jp', lineOrder: 17.4,
+    name: '伊豆修善寺 · 山葵冰淇淋（わさびソフト）',
+    country: '日本', region: '静冈县伊豆市修善寺 · 修善寺温泉街',
+    lat: 34.9712, lng: 138.9425, zoom: 17,
+    source: 'user', category: 'food',
+    aesthetics: ['美食体验', '圣地巡礼'],
+    work: '伊豆名物 · 现磨山葵软冰淇淋（わさビール / わさびソフト）',
+    summary: '在修善寺温泉街的「みつぼ商店」吃一支现磨山葵软冰淇淋：浓厚香草底上现擦新鲜山葵。',
+    intro: '伊豆是山葵（わさび）的主产地之一。修善寺温泉街中心、修禅寺正门旁的「みつぼ商店」以「わさびソフト」闻名：浓厚香草软冰淇淋上，按订单现磨天城山新鲜山葵，入口先是奶香甜味，随后是山葵特有的清爽香气与微微辛味。伊豆山葵博物馆、わさびの里等地也有同类山葵冰淇淋可顺路比较；出发前确认各店营业时间。',
+    subSpots: [
+      { name: 'みつぼ商店 · 现磨山葵软冰淇淋（修禅寺旁）', detail: '34.9712°N, 138.9425°E · 静冈县伊豆市修善寺965-1；9:00–17:00（不定休）' },
+      { name: '伊豆山葵博物馆（わさびミュージアム）', detail: '35.0569°N, 138.9850°E · 静冈县田方郡函南町塚本894-1；可参观山葵田并尝山葵冰淇淋' }
+    ],
+    photos: [
+      { wiki: ['ja', '修善寺温泉'], backupQuery: 'みつぼ商店 修善寺 わさびソフト', caption: '修善寺「みつぼ商店」的现磨山葵软冰淇淋' }
+    ]
+  },
+  {
+    id: 'wish-kawazu-sakura-fes',
+    lineId: 'line-bloom', lineOrder: 10.5,
+    name: '河津町 · 河津樱花节（河津川沿岸樱并木）',
+    country: '日本', region: '静冈县贺茂郡河津町 · 河津川沿岸',
+    lat: 34.7453, lng: 138.9954, zoom: 14,
+    source: 'user', category: 'festival',
+    aesthetics: ['人文祭典', '圣地巡礼'],
+    work: '日本最早开花的河津樱 · 每年 2 月下旬至 3 月上旬',
+    summary: '每年 2 月初至 3 月初，河津川沿岸约 4 公里的河津樱并木与油菜花同时盛开，夜间有夜樱点灯。',
+    intro: '河津樱是河津町发现的早开樱花，花期从 2 月初持续到 3 月初。河津樱花节期间，河津川沿岸约 4 公里的樱并木、油菜花田与约 100 家屋台一起热闹起来；夜间 18:00–21:00 在馆桥、踊子温泉会馆周边点灯，可看夜樱。2027 年第 37 届河津樱花节预计 2 月 6 日（周六）— 3 月 7 日（周日），会期与盛花期未必一致，出发前查看开花情报；伊豆急行「河津站」步行约 3 分钟到河岸。',
+    subSpots: [
+      { name: '河津川沿岸樱并木（馆桥 — 滨桥）', detail: '34.7453°N, 138.9954°E · 伊豆急行「河津站」步行约 3 分钟；满开期平日也拥挤，建议早起或看夜樱' },
+      { name: '峰温泉 川沿岸夜樱', detail: '34.7570°N, 138.9875°E · 会场之一，可顺路泡河津七泷/峰温泉日归汤' }
+    ],
+    photos: [
+      { wiki: ['ja', '河津桜'], backupQuery: '河津桜まつり 河津川 桜並木 菜の花', caption: '河津川沿岸的河津樱并木与油菜花——日本最早开花的樱花节' }
+    ]
+  },
+  {
+    id: 'wish-kochi-akame-katsurahama',
+    lineId: 'line-bloom', lineOrder: 10.6,
+    name: '高知 · 桂浜水族馆「红眼鲷（アカメ）」群泳',
+    country: '日本', region: '高知县高知市浦戸778 · 桂浜公园内',
+    lat: 33.4969, lng: 133.5736, zoom: 15,
+    source: 'user', category: 'festival',
+    aesthetics: ['人文祭典'],
+    work: '日本三大怪鱼之一 · 光线下映出红宝石色眼睛的幻之鱼「アカメ」',
+    summary: '日本饲养数量第一的「红眼鲷（アカメ）」群泳：桂浜水族馆用「ピカ目ライト」照出红宝石般的眼睛。',
+    intro: '「红眼鲷」是日本对「アカメ（Lates japonicus）」的称呼：它是高知县与宫崎县少数汽水域的日本固有大型鱼，因眼球在光照下反射出红宝石般的光而闻名，被列为日本三大怪鱼之一（另两种是琵琶湖大鲶与伊富鱼），环境省红色名录为绝灭危惧 IB 类。高知市桂浜公园内的「桂浜水族馆」以世界第一的饲养数量与群泳展示著称，水槽旁备有「ピカ目ライト」，游客可用来照出一排排发红的眼睛。若想边看鱼边想象野外生息地，可顺路安排高知桂浜海岸或四万十川学游馆（同样展示アカメ）。',
+    subSpots: [
+      { name: '桂浜水族馆（アカメ群泳展示）', detail: '33.4969°N, 133.5736°E · 高知市浦戸778；9:00–17:00（最终入馆16:30），JR高知站乘「桂浜行」巴士约30–40分钟到终点' },
+      { name: '四万十川学游馆 あきついお（アカメ展示）', detail: '32.9890°N, 132.9210°E · 高知县四万十市；可顺路游四万十川' }
+    ],
+    photos: [
+      { wiki: ['en', 'Katsurahama_Aquarium'], backupQuery: '桂浜水族館 アカメ 群泳', caption: '高知桂浜水族馆的「红眼鲷（アカメ）」群泳展示' }
+    ]
+  },
+  {
+    id: 'wish-drake-passage-ship',
+    lineId: 'line-nature', lineOrder: 27.5,
+    name: '德雷克海峡 · 乘极地探险船穿越',
+    country: '南极洲 & 智利/阿根廷', region: '南美洲最南端 — 南极半岛之间的西风带海域',
+    lat: -58.50, lng: -63.00, zoom: 4,
+    source: 'user', category: 'nature',
+    aesthetics: ['西幻·巨人·矮人·精灵'],
+    work: '地球最狂暴的海峡 · 世界最大洋流与「德雷克摇摆」',
+    summary: '从乌斯怀亚或蓬塔阿雷纳斯登极地探险船，用约 2 天穿越德雷克海峡抵达南极半岛，途中看信天翁与鲸。',
+    intro: '德雷克海峡是南美洲最南端（火地岛、合恩角）与南极半岛之间的开阔海域，也是南大洋西风带与南极绕极流最强劲的通道，浪高与晕船是这段 2 天航程的日常主题（水手称为「德雷克摇摆 Drake Shake」）。从阿根廷乌斯怀亚或智利蓬塔阿雷纳斯登极地探险船，沿途常能看见信天翁、岬海燕、鲸与冰山；穿越后抵达南极半岛、南设得兰群岛，再返回乌斯怀亚或经乔治王岛飞回蓬塔阿雷纳斯。航季为每年 11 月至次年 3 月，适合与已有的「南极大陆 · 菲尼斯·迦勒底」条目一次完成。',
+    subSpots: [
+      { name: '德雷克海峡（Drake Passage）穿越航线', detail: '约 58.5°S, 63.0°W · 11月—次年3月极地探险船航季，单程通常约 48 小时；晕船药、防水外套与望远镜必备' },
+      { name: '乌斯怀亚（Ushuaia）登船港', detail: '54.8019°S, 68.3030°W · 阿根廷火地岛省；多数南极探险船由此出发，可顺游火地岛国家公园' },
+      { name: '蓬塔阿雷纳斯（Punta Arenas）登船/返回港', detail: '53.1638°S, 70.9171°W · 智利；部分航次与乔治王岛航班相接，可顺游百内国家公园' }
+    ],
+    photos: [
+      { wiki: ['en', 'Drake_Passage'], backupQuery: 'Drake Passage ship albatross Antarctica cruise', caption: '德雷克海峡极地探险船与信天翁——南美洲与南极半岛之间的风暴海域' }
+    ]
   }
 ];
 
@@ -3025,6 +3102,7 @@ const ATLAS_WISHLIST_SEED = [
     'wish-aus-gerringong':     { lineId: 'line-nature' },
     'wish-tanzania-kilimanjaro': { lineId: 'line-nature' },
     'wish-sf-twin-peaks':      { lineId: 'line-nature' },
+    'wish-drake-passage-ship': { lineId: 'line-nature', extraLines: ['line-extremes'] },
 
     // 6. 🔥 生灵祭典线 (line-bloom)
     'wish-hitachi-nemophila':  { lineId: 'line-bloom', extraLines: ['line-acg'], workKey: '葬送的芙莉莲', anitabiId: 400602 },
@@ -3039,6 +3117,8 @@ const ATLAS_WISHLIST_SEED = [
     'wish-wuhan-onodera-coffee': { lineId: 'line-bloom' },
     'wish-tianjin-xiangsheng': { lineId: 'line-bloom' },
     'wish-hangzhou-tea-museum': { lineId: 'line-bloom', extraLines: ['line-ruins'] },
+    'wish-kawazu-sakura-fes': { lineId: 'line-bloom', extraLines: ['line-acg'] },
+    'wish-kochi-akame-katsurahama': { lineId: 'line-bloom' },
 
     // 7. 🎬 圣地巡礼 (line-acg)
     'wish-kanazawa-u':         { lineId: 'line-acg', extraLines: ['line-brutalist'], workKey: 'Angel Beats!', anitabiId: 1851 },
@@ -3067,7 +3147,8 @@ const ATLAS_WISHLIST_SEED = [
     'wish-kamishikimi':        { lineId: 'line-acg', workKey: '萤火之森' },
     'wish-seoul-bluearchive':  { lineId: 'line-acg', workKey: '蔚蓝档案 Blue Archive' },
     'wish-osaka-reiwa-ramen':  { lineId: 'line-acg', workKey: 'JOJO的奇妙冒险' },
-    'wish-kobe-univ-observatory': { lineId: 'line-acg', extraLines: ['line-nature'] }
+    'wish-kobe-univ-observatory': { lineId: 'line-acg', extraLines: ['line-nature'] },
+    'wish-izu-wasabi-ice':     { lineId: 'line-acg', workKey: '摇曳露营△', anitabiId: 207195 }
   };
   for (const item of ATLAS_WISHLIST_SEED) {
     const patch = ENRICH_MAP[item.id];
@@ -3215,7 +3296,11 @@ const ATLAS_WISHLIST_SEED = [
     'wish-soraoto-asakura':        '朝仓杷木·浮羽',
     'wish-seoul-bluearchive':      '蔚蓝档案咖啡馆',
     'wish-osaka-reiwa-ramen':      'れいわ拉面',
-    'wish-kobe-univ-observatory':  '神户大学观景台'
+    'wish-kobe-univ-observatory':  '神户大学观景台',
+    'wish-izu-wasabi-ice':         '修善寺·山葵冰淇淋',
+    'wish-kawazu-sakura-fes':      '河津樱花节',
+    'wish-kochi-akame-katsurahama':'桂浜·红眼鲷',
+    'wish-drake-passage-ship':     '德雷克海峡'
   };
   for (const item of ATLAS_WISHLIST_SEED) {
     if (MAP_LABEL_MAP[item.id]) item.mapLabel = MAP_LABEL_MAP[item.id];
